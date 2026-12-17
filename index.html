@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261217d" />
+  <link rel="stylesheet" href="css/styles.css?v=20261217e" />
 </head>
 <body>
   <div id="svg-tooltip" role="tooltip" aria-hidden="true"></div>
@@ -395,25 +395,29 @@
 
       <!-- 4 Principios estratégicos -->
       <div class="grid grid-4">
-        <div class="card">
+        <div class="card strat-card" data-strat-audio="no-agent">
           <span class="chip chip-accent" style="margin-bottom:0.6rem;">01 // Criterio</span>
           <h4 style="font-size:0.9rem;">Cuándo NO usar un agente</h4>
           <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;">Si las reglas son fijas, la entrada es estructurada y el coste del error es alto, usa código clásico o RPA. Más barato y 100 % predecible.</p>
+          <div class="strat-audio-slot"></div>
         </div>
-        <div class="card">
+        <div class="card strat-card" data-strat-audio="build-buy">
           <span class="chip chip-accent" style="margin-bottom:0.6rem;">02 // Decisión</span>
           <h4 style="font-size:0.9rem;">Build vs. Buy vs. Partner</h4>
           <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;"><strong style="color:var(--text);">Buy</strong> para utilidades comunes, <strong style="color:var(--text);">Build</strong> solo para ventajas competitivas propias y <strong style="color:var(--text);">Partner</strong> para acelerar el primer blueprint.</p>
+          <div class="strat-audio-slot"></div>
         </div>
-        <div class="card">
+        <div class="card strat-card" data-strat-audio="multiagent">
           <span class="chip chip-accent" style="margin-bottom:0.6rem;">03 // Secuencia</span>
           <h4 style="font-size:0.9rem;">Posponer multi-agente</h4>
           <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;">No empieces con orquestación multi-agente ni routing complejo hasta dominar un primer patrón reutilizable y medible.</p>
+          <div class="strat-audio-slot"></div>
         </div>
-        <div class="card">
+        <div class="card strat-card" data-strat-audio="northstar">
           <span class="chip chip-accent" style="margin-bottom:0.6rem;">04 // North Star</span>
           <h4 style="font-size:0.9rem;">Agente #1 vs. Agente #2</h4>
           <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;">Compara el time-to-value del primer agente frente al segundo usando la misma plantilla. Esa caída de tiempo demuestra el ROI estructural.</p>
+          <div class="strat-audio-slot"></div>
         </div>
       </div>
 
@@ -592,6 +596,7 @@
           </div>
         </div>
         <div id="trace-steps" class="row-wrap" style="margin-bottom:0.9rem;"></div>
+        <div id="trace-audio-slot" style="margin-bottom:0.9rem;"></div>
         <div id="trace-warning" class="alert-box hidden" style="margin-bottom:0.9rem;">
           <strong>Riesgo crítico detectado:</strong> registrar PII sin enmascarar (IBAN, DNI, email) y claves API en texto plano vulnera el RGPD y expone credenciales ante cualquier fuga.
         </div>
@@ -773,9 +778,9 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=20261217d"></script>
-  <script src="js/audio-data.js?v=20261217d"></script>
-  <script src="js/audio-player.js?v=20261217d"></script>
-  <script src="js/app.js?v=20261217d"></script>
+  <script src="js/data.js?v=20261217e"></script>
+  <script src="js/audio-data.js?v=20261217e"></script>
+  <script src="js/audio-player.js?v=20261217e"></script>
+  <script src="js/app.js?v=20261217e"></script>
 </body>
 </html>

@@ -174,7 +174,12 @@
           <div class="mono text-subtle" style="font-size:0.68rem;text-transform:uppercase;">Ejemplo operativo</div>
           <div class="text-muted" style="font-size:0.82rem;margin-top:0.35rem;">${a.ex}</div>
         </div>
+        <div id="autonomy-audio-slot"></div>
       </div>`;
+    const autoAudio = window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.autonomy && window.ROI_AUDIO_DATA.autonomy[a.n];
+    if (autoAudio && window.ROI_AUDIO) {
+      window.ROI_AUDIO.mount(document.getElementById('autonomy-audio-slot'), autoAudio, { compact: true });
+    }
   }
   renderAutonomy();
 
@@ -223,7 +228,12 @@
       <div class="row-wrap" style="margin-bottom:0.8rem;">
         ${d.tools.map((t) => `<span class="chip chip-strong">${t}</span>`).join('')}
       </div>
-      <div style="font-size:0.82rem;color:var(--text-muted);"><strong style="color:var(--text);">Métrica unitaria clave:</strong> ${d.metric}</div>`;
+      <div style="font-size:0.82rem;color:var(--text-muted);"><strong style="color:var(--text);">Métrica unitaria clave:</strong> ${d.metric}</div>
+      <div id="phase-audio-slot"></div>`;
+    const phaseAudio = window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.phases && window.ROI_AUDIO_DATA.phases[p];
+    if (phaseAudio && window.ROI_AUDIO) {
+      window.ROI_AUDIO.mount(document.getElementById('phase-audio-slot'), phaseAudio, { compact: true });
+    }
   }
   document.querySelectorAll('.phase-btn').forEach((b) =>
     b.addEventListener('click', () => renderPhase(b.dataset.phase))
@@ -560,12 +570,22 @@
   }
   renderSprint();
 
-  // Montar reproductores de voz Fenix en las 6 pestañas
+  // Montar reproductores de voz Fenix en las 6 pestañas y en los 4 principios estratégicos
   if (window.ROI_AUDIO && window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.tabs) {
     document.querySelectorAll('.roi-audio-slot[data-audio-tab]').forEach((slot) => {
       const key = slot.dataset.audioTab;
       const item = window.ROI_AUDIO_DATA.tabs[key];
       if (item) window.ROI_AUDIO.mount(slot, item, { compact: false });
+    });
+  }
+  if (window.ROI_AUDIO && window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.strategies) {
+    document.querySelectorAll('.strat-card[data-strat-audio]').forEach((card) => {
+      const key = card.dataset.stratAudio;
+      const item = window.ROI_AUDIO_DATA.strategies[key];
+      const slot = card.querySelector('.strat-audio-slot');
+      if (item && slot) {
+        window.ROI_AUDIO.mount(slot, item, { compact: true, hoverZoneEl: card });
+      }
     });
   }
 
@@ -626,6 +646,11 @@
       null,
       2
     );
+    const traceAudio = window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.traces && window.ROI_AUDIO_DATA.traces[trIdx];
+    const traceSlot = document.getElementById('trace-audio-slot');
+    if (traceAudio && traceSlot && window.ROI_AUDIO) {
+      window.ROI_AUDIO.mount(traceSlot, traceAudio, { compact: true });
+    }
   }
   const trSafe = document.getElementById('tr-safe');
   const trBadBtn = document.getElementById('tr-bad');
@@ -823,18 +848,31 @@
     );
     const q = document.getElementById('g-search').value.toLowerCase();
     const items = D.glossaryData.filter(
-      ([t, s, d]) => (gFilt === 'Todos' || s === gFilt) && (!q || (t + d).toLowerCase().includes(q))
+      (g) => (gFilt === 'Todos' || g.cat === gFilt) && (!q || (g.term + g.what + g.impact + g.example).toLowerCase().includes(q))
     );
     document.getElementById('g-list').innerHTML = items
       .map(
-        ([t, s, d]) => `
+        (g) => `
         <div class="accordion-item">
           <button class="accordion-trigger">
-            <span class="row-wrap">${t} <span class="chip">${s}</span></span>
+            <span class="row-wrap">${g.term} <span class="chip">${g.cat}</span></span>
             <span class="accordion-chevron">▼</span>
           </button>
           <div class="accordion-content">
-            <p class="accordion-body">${d}</p>
+            <div class="glossary-blocks">
+              <div class="glossary-block">
+                <div class="glossary-label">Qué es</div>
+                <p class="glossary-text">${g.what}</p>
+              </div>
+              <div class="glossary-block glossary-block--impact">
+                <div class="glossary-label">Impacto en ROI / Riesgo</div>
+                <p class="glossary-text">${g.impact}</p>
+              </div>
+              <div class="glossary-block">
+                <div class="glossary-label">Ejemplo real en empresa</div>
+                <p class="glossary-text">${g.example}</p>
+              </div>
+            </div>
           </div>
         </div>`
       )
