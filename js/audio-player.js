@@ -259,11 +259,10 @@
           <div class="voice-left">
             <button type="button" class="voice-play-btn" aria-label="Reproducir o pausar audio">▶</button>
             <div class="voice-meta">
-              <div class="voice-badges">
-                <span class="voice-tag"><span class="voice-pulse"></span>VOZ FENIX</span>
-                <span class="voice-hint-pill">HOVER PARA ESCUCHAR</span>
+              <div class="voice-title-row">
+                <span class="voice-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="voice-title">${item.title}</span>
               </div>
-              <div class="voice-title">${item.title}</div>
             </div>
           </div>
           <div class="voice-controls">
@@ -290,7 +289,6 @@
 
     const root = container.querySelector('.voice-player');
     const playBtn = root.querySelector('.voice-play-btn');
-    const hintPill = root.querySelector('.voice-hint-pill');
     const bar = root.querySelector('.voice-bar');
     const barFill = root.querySelector('.voice-bar-fill');
     const timeEl = root.querySelector('.voice-time');
@@ -313,9 +311,6 @@
 
       root.classList.toggle('is-playing', isPlaying);
       playBtn.textContent = isPlaying ? '❚❚' : '▶';
-      hintPill.textContent = isPlaying
-        ? (isPinned ? 'FIJADO · SONANDO' : 'SONANDO (HOVER)')
-        : (cur > 0.5 ? 'PAUSADO · REANUDAR' : 'HOVER PARA ESCUCHAR');
 
       barFill.style.width = `${pct.toFixed(2)}%`;
       timeEl.textContent = `${formatTime(cur)} / ${formatTime(dur)}`;
