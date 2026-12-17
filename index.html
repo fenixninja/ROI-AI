@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROI-AI · Plataforma Ejecutiva de ROI para Apps y Agentes de IA | corporate.fenix.ninja</title>
+  <meta name="description" content="Marco ejecutivo, simulador FinOps a 36 meses, arquitectura de producción, auditoría RGPD / EU AI Act y biblioteca de prompts para proyectos de agentes de IA." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://roi-ai.corporate.fenix.ninja/" />
+  <meta property="og:title" content="ROI-AI · corporate.fenix.ninja" />
+  <meta property="og:description" content="Simulador FinOps de ROI a 36 meses, arquitectura agéntica, auditoría inalterable y gobernanza para equipos corporativos." />
+  <link rel="icon" type="image/png" href="src/logo_unicorn-bg.png" />
+
+  <!-- Tipografías oficiales fenix.ninja -->
+  <link href="https://fonts.cdnfonts.com/css/ethnocentric" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v=20261217b" />
+</head>
+<body>
+  <div id="svg-tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <!-- HEADER STICKY -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div class="brand-wrap">
+          <a href="#top" class="brand-link">
+            <span class="brand-dot"></span>
+            <span>ROI-AI <span class="text-accent">//</span> CORPORATE.FENIX.NINJA</span>
+          </a>
+          <span class="brand-sub">Arquitectura, FinOps y gobernanza para pasar de pilotos a producción rentable</span>
+        </div>
+        <div class="header-meta">
+          <span class="chip chip-accent">BUILD · LAUNCH · MANAGE</span>
+          <span class="chip">EU AI Act &amp; FinOps</span>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Navegación principal">
+        <button class="nav-tab active" data-tab="resumen" role="tab" aria-selected="true">01 // Resumen</button>
+        <button class="nav-tab" data-tab="arquitectura" role="tab" aria-selected="false">02 // Arquitectura</button>
+        <button class="nav-tab" data-tab="roi" role="tab" aria-selected="false">03 // Simulador ROI</button>
+        <button class="nav-tab" data-tab="auditoria" role="tab" aria-selected="false">04 // Auditoría y UE</button>
+        <button class="nav-tab" data-tab="prompts" role="tab" aria-selected="false">05 // Prompts</button>
+        <button class="nav-tab" data-tab="conceptos" role="tab" aria-selected="false">06 // Glosario y Quiz</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+
+    <!-- =========================================================
+         01 // RESUMEN Y BENCHMARK
+         ========================================================= -->
+    <section id="tab-resumen" class="tab-panel active">
+      <div class="card card-hero">
+        <div class="section-head" style="margin-bottom:1.25rem;">
+          <div style="max-width:740px;">
+            <div class="row-wrap">
+              <span class="chip chip-accent">De chat a agentes que actúan</span>
+              <span class="chip">Lean Teams</span>
+            </div>
+            <h1 class="hero-title">De pilotos aislados a producción repetible con ROI medible</h1>
+            <p class="section-desc">
+              Los equipos ágiles logran retorno sostenible cuando sustituyen integraciones artesanales por un ciclo de vida estandarizado: <strong style="color:var(--text);">BUILD → LAUNCH → MANAGE</strong>, con gobernanza, evaluaciones continuas y control de costes unitarios desde el primer día.
+            </p>
+          </div>
+          <div class="subcard" style="min-width:260px;">
+            <div class="mono text-subtle" style="font-size:0.68rem;text-transform:uppercase;margin-bottom:0.5rem;">Modo de lectura de KPIs</div>
+            <div class="btn-group" style="width:100%;">
+              <button id="fc-off" class="seg-btn active" style="flex:1;">Benchmark</button>
+              <button id="fc-on" class="seg-btn" style="flex:1;">Lectura crítica</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="kpi-grid" class="grid grid-3"></div>
+      </div>
+
+      <!-- Escalera de 5 niveles de autonomía -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Escalera de 5 niveles de autonomía</h2>
+            <p class="section-desc">Selecciona cada nivel para evaluar el control técnico, el perfil de riesgo y la supervisión humana necesaria.</p>
+          </div>
+          <span class="chip">Modelo de Madurez</span>
+        </div>
+        <div class="grid grid-12">
+          <div id="autonomy-steps" class="col-5 stack"></div>
+          <div id="autonomy-detail" class="col-7 subcard"></div>
+        </div>
+      </div>
+
+      <!-- Repeat Tax -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">El «Impuesto de Repetición» (Repeat Tax)</h2>
+            <p class="section-desc">Esfuerzo acumulado del agente #1 al #8 comparando integraciones ad-hoc frente a un patrón reutilizable.</p>
+          </div>
+          <div class="row-wrap">
+            <span class="legend-item"><span class="legend-swatch" style="background:rgba(242,242,240,0.72);"></span> Ad-hoc por agente</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#F25C1F;"></span> Patrón reutilizable</span>
+          </div>
+        </div>
+        <div id="repeat-tax-svg" class="table-wrap"></div>
+      </div>
+
+      <!-- 4 Bloqueos + Casos reales -->
+      <div class="grid grid-12">
+        <div class="col-7 card">
+          <div class="section-head" style="margin-bottom:1rem;">
+            <h3 class="section-title">Los 4 bloqueos tras el piloto</h3>
+          </div>
+          <div class="grid grid-2">
+            <div class="subcard">
+              <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">01 // Repeat Tax</div>
+              <p style="font-size:0.8rem;color:var(--text-muted);">Modelos, RAG, monitoreo y seguridad dispersos convierten cada nuevo agente en una integración desde cero.</p>
+            </div>
+            <div class="subcard">
+              <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">02 // Personalización fiable</div>
+              <p style="font-size:0.8rem;color:var(--text-muted);">Sin plantillas ni guardrails, las variaciones de entrada provocan respuestas inconsistentes y retrabajo.</p>
+            </div>
+            <div class="subcard">
+              <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">03 // Escalado y operación</div>
+              <p style="font-size:0.8rem;color:var(--text-muted);">La orquestación manual y los runbooks artesanales frenan a los equipos pequeños al crecer el volumen.</p>
+            </div>
+            <div class="subcard">
+              <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">04 // Seguridad tardía</div>
+              <p style="font-size:0.8rem;color:var(--text-muted);">Añadir identidad, permisos y gobernanza al final del proyecto bloquea el paso a producción.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-5 card">
+          <div class="section-head" style="margin-bottom:1rem;">
+            <h3 class="section-title">Referencias de industria</h3>
+          </div>
+          <div class="stack">
+            <div class="subcard">
+              <div style="font-weight:700;font-size:0.84rem;">Ahold Delhaize USA</div>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">«Nuestros ingenieros usan IA para analizar y mejorar código en <strong style="color:var(--text);">800 repositorios</strong>. Mayor velocidad sin comprometer calidad.»</p>
+            </div>
+            <div class="subcard">
+              <div style="font-weight:700;font-size:0.84rem;">SoftBank Corp.</div>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Infraestructura de atención al cliente basada en capacidades agénticas escalables orientada a elevar la tasa de resolución.</p>
+            </div>
+            <div class="subcard">
+              <div style="font-weight:700;font-size:0.84rem;">Children International</div>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">«Dejamos que la tecnología haga lo que hacen los ordenadores para dedicarnos a lo que solo los humanos pueden hacer.»</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02 // ARQUITECTURA Y RUNTIME
+         ========================================================= -->
+    <section id="tab-arquitectura" class="tab-panel">
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Ciclo de vida: BUILD → LAUNCH → MANAGE</h2>
+            <p class="section-desc">Inspecciona cada fase para revisar su stack operativo y la métrica unitaria asociada.</p>
+          </div>
+        </div>
+        <div class="grid grid-3" style="margin-bottom:1rem;">
+          <button data-phase="build" class="phase-btn active">
+            <div class="mono text-accent" style="font-size:0.7rem;font-weight:700;">FASE 01</div>
+            <div style="font-size:1.05rem;font-weight:700;margin-top:0.2rem;">BUILD</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.2rem;">Agentic DevOps y CI/CD</div>
+          </button>
+          <button data-phase="launch" class="phase-btn">
+            <div class="mono text-accent" style="font-size:0.7rem;font-weight:700;">FASE 02</div>
+            <div style="font-size:1.05rem;font-weight:700;margin-top:0.2rem;">LAUNCH</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.2rem;">Blueprint reutilizable</div>
+          </button>
+          <button data-phase="manage" class="phase-btn">
+            <div class="mono text-accent" style="font-size:0.7rem;font-weight:700;">FASE 03</div>
+            <div style="font-size:1.05rem;font-weight:700;margin-top:0.2rem;">MANAGE</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);margin-top:0.2rem;">Operaciones y guardrails</div>
+          </button>
+        </div>
+        <div id="phase-detail" class="subcard"></div>
+      </div>
+
+      <!-- Blueprint SVG -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Blueprint de Arquitectura de Producción</h2>
+            <p class="section-desc">Capas estándar de ingeniería, datos, runtime y gobernanza para despliegues corporativos.</p>
+          </div>
+          <label class="chip chip-accent" style="cursor:pointer;padding:0.45rem 0.8rem;">
+            <input id="toggle-audit-layer" type="checkbox" />
+            <span>Superponer capa de Auditoría y Compliance</span>
+          </label>
+        </div>
+        <div id="blueprint-svg" class="table-wrap"></div>
+      </div>
+
+      <!-- Asistente de arquitectura y runtime -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Asistente de Arquitectura y Runtime</h2>
+            <p class="section-desc">Ajusta el perfil operativo de tu proyecto para obtener la recomendación de patrón y runtime.</p>
+          </div>
+        </div>
+        <div class="grid grid-12">
+          <div class="col-5 subcard stack">
+            <div>
+              <label for="rec-vol" class="field-label">Volumen y estacionalidad</label>
+              <select id="rec-vol">
+                <option value="bajo">Bajo o esporádico (picos puntuales)</option>
+                <option value="medio" selected>Medio / constante (miles de eventos/mes)</option>
+                <option value="alto">Muy alto / 24x7 (baja latencia estricta)</option>
+              </select>
+            </div>
+            <div>
+              <label for="rec-comp" class="field-label">Control y compliance exigido</label>
+              <select id="rec-comp">
+                <option value="estandar">Estándar (SaaS gestionado)</option>
+                <option value="alto" selected>Alto (red privada, RBAC, auditoría)</option>
+                <option value="extremo">Extremo (redes aisladas, custom OS/GPUs)</option>
+              </select>
+            </div>
+            <div>
+              <label for="rec-team" class="field-label">Tamaño del equipo técnico</label>
+              <select id="rec-team">
+                <option value="lean" selected>Pequeño / Lean (1–5 devs)</option>
+                <option value="mid">Medio (6–20 devs con DevOps)</option>
+                <option value="ent">Grande (equipo dedicado de plataforma/SRE)</option>
+              </select>
+            </div>
+            <div>
+              <label for="rec-flow" class="field-label">Complejidad del flujo de negocio</label>
+              <select id="rec-flow">
+                <option value="det">Reglas fijas y pasos predecibles</option>
+                <option value="wf" selected>Multi-paso con contexto no estructurado</option>
+                <option value="multi">Coordinación entre varios dominios/equipos</option>
+              </select>
+            </div>
+          </div>
+          <div id="rec-output" class="col-7 grid grid-2"></div>
+        </div>
+      </div>
+
+      <!-- Comparativa de ecosistemas -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Comparativa de ecosistemas y anti vendor lock-in</h2>
+            <p class="section-desc">Equivalencias por capa entre Azure, stack open-source agnóstico y AWS / GCP.</p>
+          </div>
+          <div class="btn-group">
+            <button data-eco="all" class="seg-btn eco-btn active">Todos</button>
+            <button data-eco="ms" class="seg-btn eco-btn">Azure</button>
+            <button data-eco="oss" class="seg-btn eco-btn">Open-Source</button>
+            <button data-eco="cloud" class="seg-btn eco-btn">AWS / GCP</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Capa</th>
+                <th class="col-ms">Microsoft / Azure</th>
+                <th class="col-oss">Agnóstico / Open-Source</th>
+                <th class="col-cloud">AWS / GCP</th>
+              </tr>
+            </thead>
+            <tbody id="eco-tbody"></tbody>
+          </table>
+        </div>
+        <div class="subcard-accent" style="margin-top:1rem;font-size:0.8rem;">
+          <strong style="color:var(--accent);">Cómo reducir el vendor lock-in:</strong> adopta estándares abiertos (<strong>MCP</strong> para herramientas, <strong>OpenTelemetry</strong> para trazas, <strong>APIs compatibles con OpenAI</strong> para modelos y un <strong>Golden Dataset</strong> en JSONL propio) para cambiar de proveedor sin reescribir la lógica de negocio.
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 // SIMULADOR ROI Y CARTERA
+         ========================================================= -->
+    <section id="tab-roi" class="tab-panel">
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Simulador FinOps y ROI de Agentes (36 meses)</h2>
+            <p class="section-desc">Modela el coste real de tokens multi-paso (multiplicador agéntico), plataforma, mantenimiento y ahorro por optimización.</p>
+          </div>
+          <div class="btn-group">
+            <button data-rpre="cons" class="seg-btn roi-pre">Conservador (PYME)</button>
+            <button data-rpre="bal" class="seg-btn roi-pre active">Equilibrado</button>
+            <button data-rpre="ent" class="seg-btn roi-pre">Escala Enterprise</button>
+          </div>
+        </div>
+
+        <div class="grid grid-12">
+          <div class="col-5 subcard stack">
+            <div>
+              <div class="row-between" style="font-size:0.8rem;margin-bottom:0.35rem;">
+                <label for="r-vol">Tareas / tickets mensuales</label>
+                <span id="r-vol-v" class="mono text-accent" style="font-weight:700;">5.000</span>
+              </div>
+              <input id="r-vol" type="range" class="fenix-slider" min="500" max="50000" step="500" value="5000" />
+            </div>
+            <div>
+              <div class="row-between" style="font-size:0.8rem;margin-bottom:0.35rem;">
+                <label for="r-hcost">Coste humano actual por tarea (€)</label>
+                <span id="r-hcost-v" class="mono" style="font-weight:700;">6,5 €</span>
+              </div>
+              <input id="r-hcost" type="range" class="fenix-slider" min="1" max="30" step="0.5" value="6.5" />
+            </div>
+            <div>
+              <div class="row-between" style="font-size:0.8rem;margin-bottom:0.35rem;">
+                <label for="r-auto">Tasa de resolución autónoma (%)</label>
+                <span id="r-auto-v" class="mono text-accent" style="font-weight:700;">45%</span>
+              </div>
+              <input id="r-auto" type="range" class="fenix-slider" min="10" max="90" step="1" value="45" />
+            </div>
+            <div>
+              <div class="row-between" style="font-size:0.8rem;margin-bottom:0.35rem;">
+                <label for="r-mult">Multiplicador de tokens agéntico</label>
+                <span id="r-mult-v" class="mono" style="font-weight:700;">6x</span>
+              </div>
+              <input id="r-mult" type="range" class="fenix-slider" min="1" max="20" step="1" value="6" />
+              <div class="mono text-subtle" style="font-size:0.68rem;margin-top:0.2rem;">1x = prompt simple · 20x = multi-paso con RAG y reintentos</div>
+            </div>
+            <div class="grid grid-3" style="gap:0.5rem;">
+              <div>
+                <label for="r-init" class="field-label">Inv. inicial (€)</label>
+                <input id="r-init" type="number" min="0" step="1000" value="35000" class="mono" />
+              </div>
+              <div>
+                <label for="r-plat" class="field-label">Plataf./mes (€)</label>
+                <input id="r-plat" type="number" min="0" step="100" value="1400" class="mono" />
+              </div>
+              <div>
+                <label for="r-maint" class="field-label">Mant./mes (€)</label>
+                <input id="r-maint" type="number" min="0" step="100" value="1200" class="mono" />
+              </div>
+            </div>
+            <label class="subcard-accent" style="display:flex;align-items:flex-start;gap:0.6rem;cursor:pointer;font-size:0.78rem;">
+              <input id="r-opt" type="checkbox" checked style="margin-top:2px;" />
+              <span><strong style="color:var(--text);">Activar Model Routing + Prompt Caching</strong><br><span class="text-muted">Deriva tareas simples a modelos ligeros y cachea contexto base (~55 % menos gasto en tokens).</span></span>
+            </label>
+          </div>
+
+          <div class="col-7 stack" style="justify-content:space-between;">
+            <div class="grid grid-4" style="gap:0.75rem;">
+              <div class="subcard">
+                <div class="mono text-subtle" style="font-size:0.66rem;text-transform:uppercase;">ROI a 3 años</div>
+                <div id="ro-roi" class="kpi-value" style="margin-top:0.3rem;">0%</div>
+              </div>
+              <div class="subcard">
+                <div class="mono text-subtle" style="font-size:0.66rem;text-transform:uppercase;">Payback</div>
+                <div id="ro-payback" class="kpi-value" style="margin-top:0.3rem;color:var(--text);">0 m</div>
+              </div>
+              <div class="subcard">
+                <div class="mono text-subtle" style="font-size:0.66rem;text-transform:uppercase;">Cost-to-Serve</div>
+                <div id="ro-cts" class="mono" style="font-size:0.88rem;font-weight:700;margin-top:0.55rem;">6,50 → 4,20 €</div>
+              </div>
+              <div class="subcard">
+                <div class="mono text-subtle" style="font-size:0.66rem;text-transform:uppercase;">Ahorro tokens/m</div>
+                <div id="ro-tok" class="kpi-value" style="font-size:1.25rem;margin-top:0.4rem;">0 €</div>
+              </div>
+            </div>
+
+            <div class="subcard">
+              <div class="row-between" style="margin-bottom:0.65rem;">
+                <span style="font-size:0.82rem;font-weight:600;">Flujo acumulado a 36 meses (valor vs. costes totales)</span>
+                <div class="row-wrap">
+                  <span class="legend-item"><span class="legend-swatch" style="background:#F25C1F;"></span> Valor acumulado</span>
+                  <span class="legend-item"><span class="legend-swatch" style="background:rgba(242,242,240,0.72);"></span> Coste acumulado</span>
+                </div>
+              </div>
+              <div id="roi-chart-svg" class="table-wrap"></div>
+            </div>
+
+            <p class="mono text-subtle" style="font-size:0.7rem;">
+              Calibración orientativa: coste base de 0,02 € por tarea simple antes del multiplicador agéntico.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Principios estratégicos -->
+      <div class="grid grid-4">
+        <div class="card">
+          <span class="chip chip-accent" style="margin-bottom:0.6rem;">01 // Criterio</span>
+          <h4 style="font-size:0.9rem;">Cuándo NO usar un agente</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;">Si las reglas son fijas, la entrada es estructurada y el coste del error es alto, usa código clásico o RPA. Más barato y 100 % predecible.</p>
+        </div>
+        <div class="card">
+          <span class="chip chip-accent" style="margin-bottom:0.6rem;">02 // Decisión</span>
+          <h4 style="font-size:0.9rem;">Build vs. Buy vs. Partner</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;"><strong style="color:var(--text);">Buy</strong> para utilidades comunes, <strong style="color:var(--text);">Build</strong> solo para ventajas competitivas propias y <strong style="color:var(--text);">Partner</strong> para acelerar el primer blueprint.</p>
+        </div>
+        <div class="card">
+          <span class="chip chip-accent" style="margin-bottom:0.6rem;">03 // Secuencia</span>
+          <h4 style="font-size:0.9rem;">Posponer multi-agente</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;">No empieces con orquestación multi-agente ni routing complejo hasta dominar un primer patrón reutilizable y medible.</p>
+        </div>
+        <div class="card">
+          <span class="chip chip-accent" style="margin-bottom:0.6rem;">04 // North Star</span>
+          <h4 style="font-size:0.9rem;">Agente #1 vs. Agente #2</h4>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.4rem;">Compara el time-to-value del primer agente frente al segundo usando la misma plantilla. Esa caída de tiempo demuestra el ROI estructural.</p>
+        </div>
+      </div>
+
+      <!-- Cartera editable -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Cartera editable de casos de uso y agentes</h2>
+            <p class="section-desc">Persistencia automática en navegador con exportación directa a CSV.</p>
+          </div>
+          <div class="row-wrap">
+            <button id="m-add-btn" class="btn btn-accent">+ Añadir fila</button>
+            <button id="m-csv-btn" class="btn">Exportar CSV</button>
+          </div>
+        </div>
+
+        <form id="m-form" class="hidden subcard grid grid-4" style="margin-bottom:1rem;gap:0.65rem;">
+          <input id="mf-name" required placeholder="Caso de uso *" />
+          <select id="mf-type"><option>Determinista</option><option selected>Workflow</option><option>Agente</option></select>
+          <select id="mf-risk"><option>Bajo</option><option selected>Medio</option><option>Alto</option></select>
+          <input id="mf-owner" required placeholder="Responsable *" />
+          <input id="mf-metric" required placeholder="Métrica unitaria *" />
+          <input id="mf-vol" type="number" min="0" placeholder="Tareas/mes" value="1000" />
+          <input id="mf-guard" required placeholder="Guardrail principal *" />
+          <div class="row-wrap">
+            <button type="submit" class="btn btn-accent" style="flex:1;">Guardar</button>
+            <button type="button" id="m-cancel" class="btn">Cancelar</button>
+          </div>
+        </form>
+
+        <div class="table-wrap">
+          <table class="data-table" style="min-width:900px;">
+            <thead>
+              <tr>
+                <th>Caso de uso</th>
+                <th>Tipo</th>
+                <th>Riesgo</th>
+                <th>Responsable</th>
+                <th>Métrica unitaria</th>
+                <th style="text-align:right;">Tareas/mes</th>
+                <th>Guardrail principal</th>
+                <th>Estado</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="portfolio-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Sprint IA de 5 días -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Sprint IA de 5 días: de la idea al piloto validado</h2>
+            <p class="section-desc">Pasa el cursor o haz clic en cada día para asentar la secuencia operativa antes de escalar a 30–60–90 días.</p>
+          </div>
+          <span class="chip chip-accent">Metodología 1 semana</span>
+        </div>
+        <div id="sprint-list" class="sprint-list" role="list"></div>
+      </div>
+
+      <!-- Roadmap 30-60-90 -->
+      <div class="card">
+        <div class="section-head">
+          <h2 class="section-title">Roadmap interactivo 30–60–90 días</h2>
+          <div class="row-wrap">
+            <div class="progress-track"><div id="rm-bar" class="progress-fill" style="width:0%;"></div></div>
+            <span id="rm-text" class="mono text-accent" style="font-size:0.78rem;font-weight:700;">0/9</span>
+          </div>
+        </div>
+        <div id="roadmap-grid" class="grid grid-3"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 // AUDITORÍA, SEGURIDAD Y NORMATIVA UE
+         ========================================================= -->
+    <section id="tab-auditoria" class="tab-panel">
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Controles de plataforma y cumplimiento europeo</h2>
+            <p class="section-desc">Base técnica mínima para operar agentes en entornos regulados bajo RGPD y EU AI Act.</p>
+          </div>
+          <span class="chip chip-accent">RGPD + EU AI Act</span>
+        </div>
+        <div class="grid grid-2">
+          <div class="subcard">
+            <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.55rem;">CONTROLES DE PLATAFORMA</div>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:0.45rem;font-size:0.82rem;color:var(--text-muted);">
+              <li>• <strong style="color:var(--text);">Identidad de Agente:</strong> identidad única y privilegio mínimo.</li>
+              <li>• <strong style="color:var(--text);">Prompt Shields:</strong> defensa frente a prompt injection y jailbreak.</li>
+              <li>• <strong style="color:var(--text);">Gobierno de Datos:</strong> DLP, clasificación y protección en runtime.</li>
+              <li>• <strong style="color:var(--text);">Control Plane:</strong> observabilidad y políticas centralizadas.</li>
+            </ul>
+          </div>
+          <div class="subcard-accent">
+            <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.55rem;">CAPAS DE CUMPLIMIENTO (UE)</div>
+            <ul style="list-style:none;display:flex;flex-direction:column;gap:0.45rem;font-size:0.82rem;color:var(--text-muted);">
+              <li>• <strong style="color:var(--text);">RGPD:</strong> minimización de PII, base legal y Zero Data Retention.</li>
+              <li>• <strong style="color:var(--text);">Ley de IA de la UE:</strong> clasificación de riesgo y trazabilidad documental.</li>
+              <li>• <strong style="color:var(--text);">Trazas append-only:</strong> firmadas con hash fuera del LLM.</li>
+              <li>• <strong style="color:var(--text);">Circuit Breakers + HITL:</strong> pausa obligatoria en acciones críticas.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Visor Traza JSON -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Visor de Traza de Auditoría Inalterable (Append-Only)</h2>
+            <p class="section-desc">Escenario: agente financiero procesando una solicitud de reembolso de <strong style="color:var(--text);">2.400 €</strong>.</p>
+          </div>
+          <div class="btn-group">
+            <button id="tr-safe" class="seg-btn active">Correcto: enmascarado</button>
+            <button id="tr-bad" class="seg-btn">Anti-patrón: texto plano</button>
+          </div>
+        </div>
+        <div id="trace-steps" class="row-wrap" style="margin-bottom:0.9rem;"></div>
+        <div id="trace-warning" class="alert-box hidden" style="margin-bottom:0.9rem;">
+          <strong>Riesgo crítico detectado:</strong> registrar PII sin enmascarar (IBAN, DNI, email) y claves API en texto plano vulnera el RGPD y expone credenciales ante cualquier fuga.
+        </div>
+        <pre id="trace-json" class="code-block"></pre>
+      </div>
+
+      <!-- HITL + Errores críticos -->
+      <div class="grid grid-12">
+        <div class="col-6 card">
+          <div class="section-head" style="margin-bottom:1rem;">
+            <h3 class="section-title">Simulador Matriz Human-in-the-Loop (HITL)</h3>
+          </div>
+          <div class="stack" style="margin-bottom:1rem;">
+            <div>
+              <label for="hitl-action" class="field-label">Tipo de acción del agente</label>
+              <select id="hitl-action">
+                <option value="read">Consulta interna (solo lectura)</option>
+                <option value="draft">Borrador de email / respuesta</option>
+                <option value="crm">Modificación de registro en CRM</option>
+                <option value="delete">Borrado masivo de registros</option>
+                <option value="fin" selected>Transacción financiera / reembolso</option>
+                <option value="legal">Comunicación legal externa</option>
+              </select>
+            </div>
+            <div>
+              <label for="hitl-impact" class="field-label">Impacto económico / alcance</label>
+              <select id="hitl-impact">
+                <option value="low">Bajo (&lt; 200 € / 1 registro)</option>
+                <option value="med" selected>Medio (200–5.000 € / equipo)</option>
+                <option value="high">Alto (&gt; 5.000 € / cliente o regulador)</option>
+              </select>
+            </div>
+          </div>
+          <div id="hitl-result" class="subcard stack" style="gap:0.45rem;font-size:0.82rem;color:var(--text-muted);"></div>
+        </div>
+
+        <div class="col-6 card">
+          <div class="section-head" style="margin-bottom:1rem;">
+            <h3 class="section-title">Errores críticos y Red Teaming</h3>
+            <span class="chip chip-accent">Alertas</span>
+          </div>
+          <div class="stack">
+            <div class="subcard" style="font-size:0.8rem;color:var(--text-muted);"><strong style="color:var(--text);">Prompt Injection / Jailbreak:</strong> textos externos que intentan sobrescribir las reglas del agente.</div>
+            <div class="subcard" style="font-size:0.8rem;color:var(--text-muted);"><strong style="color:var(--text);">Confused Deputy:</strong> otorgar credenciales globales de administrador al orquestador en vez de permisos por usuario.</div>
+            <div class="subcard" style="font-size:0.8rem;color:var(--text-muted);"><strong style="color:var(--text);">Bucles sin Circuit Breaker:</strong> reintentos infinitos de herramientas que disparan la factura en minutos.</div>
+            <div class="subcard-accent" style="font-size:0.8rem;color:var(--text-muted);"><strong style="color:var(--accent);">Observabilidad fuera del LLM:</strong> los logs y auditorías deben vivir siempre en infraestructura determinista externa.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Radar Madurez -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Radar de Madurez: Auditoría y Normativa</h2>
+            <p class="section-desc">Evalúa cada pilar de 1 (inicial) a 5 (maduro) para detectar tu prioridad inmediata.</p>
+          </div>
+          <span id="ar-score" class="chip chip-accent" style="font-size:0.86rem;padding:0.35rem 0.85rem;">18 / 30</span>
+        </div>
+        <div class="grid grid-12" style="align-items:center;">
+          <div id="ar-sliders" class="col-6 stack"></div>
+          <div class="col-6 stack" style="align-items:center;">
+            <div id="ar-svg" style="width:100%;max-width:300px;"></div>
+            <div id="ar-reco" class="subcard" style="width:100%;font-size:0.82rem;color:var(--text-muted);"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checklist 12 puntos -->
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Checklist «Listo para Producción» (12 controles)</h2>
+            <p class="section-desc">6 controles de arquitectura y operación + 6 controles de auditoría y cumplimiento.</p>
+          </div>
+          <div class="row-wrap">
+            <div class="progress-track"><div id="prod-bar" class="progress-fill" style="width:0%;"></div></div>
+            <span id="prod-pct" class="mono text-accent" style="font-size:0.78rem;font-weight:700;">0%</span>
+          </div>
+        </div>
+        <div id="prod-checklist" class="grid grid-2"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         05 // BIBLIOTECA DE PROMPTS
+         ========================================================= -->
+    <section id="tab-prompts" class="tab-panel">
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Biblioteca de 12 Prompts de Producción</h2>
+            <p class="section-desc">Variables <span class="prompt-var">[ENTRE CORCHETES]</span> listas para sustituir y copiar en tus flujos.</p>
+          </div>
+          <input id="p-search" type="text" placeholder="Buscar prompt..." style="max-width:260px;" />
+        </div>
+        <div id="p-filters" class="row-wrap" style="margin-bottom:1.15rem;"></div>
+        <div id="p-grid" class="grid grid-2"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06 // CONCEPTOS, GLOSARIO Y QUIZ
+         ========================================================= -->
+    <section id="tab-conceptos" class="tab-panel">
+      <div class="card">
+        <div class="section-head" style="margin-bottom:1rem;">
+          <h2 class="section-title">Modelo mental de la arquitectura agéntica</h2>
+        </div>
+        <div class="grid grid-4">
+          <div class="subcard"><span class="chip chip-accent" style="margin-bottom:0.5rem;">Core</span><div style="font-weight:700;font-size:0.84rem;">Motor = Modelo (LLM)</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Capacidad de razonamiento.</p></div>
+          <div class="subcard"><span class="chip chip-accent" style="margin-bottom:0.5rem;">Core</span><div style="font-weight:700;font-size:0.84rem;">GPS = Herramientas y datos</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Permiten actuar sin alucinar.</p></div>
+          <div class="subcard"><span class="chip chip-accent" style="margin-bottom:0.5rem;">Core</span><div style="font-weight:700;font-size:0.84rem;">Conductor = Agente</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Decide el siguiente paso y pide ayuda.</p></div>
+          <div class="subcard"><span class="chip chip-accent" style="margin-bottom:0.5rem;">Core</span><div style="font-weight:700;font-size:0.84rem;">Ruta y normas = Workflow</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Pasos, reintentos, aprobaciones y métricas.</p></div>
+          <div class="subcard"><span class="chip" style="margin-bottom:0.5rem;">Control</span><div style="font-weight:700;font-size:0.84rem;">Caja negra = Traza inalterable</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Log append-only para auditar incidentes.</p></div>
+          <div class="subcard"><span class="chip" style="margin-bottom:0.5rem;">Control</span><div style="font-weight:700;font-size:0.84rem;">Fusible = Circuit Breaker</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Corta bucles infinitos y sobrecostes.</p></div>
+          <div class="subcard"><span class="chip" style="margin-bottom:0.5rem;">Control</span><div style="font-weight:700;font-size:0.84rem;">ITV = Evals en CI/CD</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Pruebas automáticas antes de desplegar.</p></div>
+          <div class="subcard"><span class="chip" style="margin-bottom:0.5rem;">Control</span><div style="font-weight:700;font-size:0.84rem;">Peaje con operador = HITL</div><p style="font-size:0.78rem;color:var(--text-muted);margin-top:0.25rem;">Pausa humana en decisiones de riesgo alto.</p></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-head" style="margin-bottom:1rem;">
+          <h2 class="section-title">Comparativa de patrones de automatización</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Patrón</th>
+                <th>Coste tokens</th>
+                <th>Predictibilidad</th>
+                <th>Latencia</th>
+                <th>Riesgo</th>
+                <th>Cuándo usarlo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="cell-strong">Asistente / Chat</td><td>Bajo (1x)</td><td>Media</td><td>Baja</td><td>Bajo</td><td>Borradores y consultas rápidas con humano</td></tr>
+              <tr><td class="cell-strong">Flujo Determinista</td><td>Nulo / Mínimo</td><td>Muy alta (100 %)</td><td>Muy baja</td><td>Muy bajo</td><td>Reglas fijas, datos estructurados y cálculos</td></tr>
+              <tr><td class="cell-strong text-accent">Workflow Agéntico</td><td>Medio (4–10x)</td><td>Alta (con evals)</td><td>Media</td><td>Medio</td><td>Triaje, facturas y soporte con aprobaciones</td></tr>
+              <tr><td class="cell-strong">Multi-Agente Autónomo</td><td>Alto (12–25x+)</td><td>Variable</td><td>Alta</td><td>Alto</td><td>Solo tras dominar un patrón simple estable</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-head">
+          <h2 class="section-title">Glosario técnico (24 términos)</h2>
+          <input id="g-search" type="text" placeholder="Buscar término..." style="max-width:250px;" />
+        </div>
+        <div id="g-filters" class="row-wrap" style="margin-bottom:1rem;"></div>
+        <div id="g-list" class="stack"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Autoevaluación ejecutiva (6 preguntas)</h2>
+            <p class="section-desc">Valida criterios de ROI, arquitectura, FinOps y auditoría agéntica.</p>
+          </div>
+          <div class="row-wrap">
+            <span id="quiz-score" class="chip chip-accent">0 / 6</span>
+            <button id="quiz-reset" class="btn">Reiniciar</button>
+          </div>
+        </div>
+        <div id="quiz-wrap" class="stack"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row-between">
+      <div><strong style="color:var(--text);">ROI-AI</strong> · <a href="https://corporate.fenix.ninja">corporate.fenix.ninja</a></div>
+      <div>Simuladores orientativos para planificación FinOps y arquitectura; no constituyen asesoría legal ni de auditoría.</div>
+    </div>
+  </footer>
+
+  <script src="js/data.js?v=20261217b"></script>
+  <script src="js/app.js?v=20261217b"></script>
+</body>
+</html>
