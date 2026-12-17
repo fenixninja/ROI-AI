@@ -451,6 +451,43 @@
   updateROI();
   mountRoiPresetAudio();
 
+  document.getElementById('roi-export-md')?.addEventListener('click', () => {
+    const vol = document.getElementById('r-vol-v').textContent;
+    const hc = document.getElementById('r-hcost-v').textContent;
+    const auto = document.getElementById('r-auto-v').textContent;
+    const mult = document.getElementById('r-mult-v').textContent;
+    const roi = document.getElementById('ro-roi').textContent;
+    const pb = document.getElementById('ro-payback').textContent;
+    const cts = document.getElementById('ro-cts').textContent;
+    const tok = document.getElementById('ro-tok').textContent;
+    const md = [
+      '# Resumen Ejecutivo · Retorno de IA en Equipos (36 meses)',
+      '',
+      `- **Volumen mensual:** ${vol} tareas`,
+      `- **Coste humano actual:** ${hc}/tarea`,
+      `- **Resolución autónoma estimada:** ${auto}`,
+      `- **Multiplicador de tokens agéntico:** ${mult}`,
+      '',
+      '## Resultados Proyectados',
+      `- **ROI a 3 años:** ${roi}`,
+      `- **Payback estimado:** ${pb}`,
+      `- **Cost-to-Serve:** ${cts}`,
+      `- **Ahorro mensual en tokens (Routing + Caching):** ${tok}`,
+      '',
+      '---',
+      '*Diagnóstico generado en [corporate.fenix.ninja](https://corporate.fenix.ninja/) · ¿Validamos este plan en 30 min? → https://fenix.ninja/#contact*'
+    ].join('\n');
+    const blob = new Blob([md], { type: 'text/markdown;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'resumen_ejecutivo_roi_ia.md';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  });
+
   // Cartera editable de casos de uso
   let portfolio = lsGet('portfolio', D.defPortfolio);
   function renderPortfolio() {
