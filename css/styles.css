@@ -833,6 +833,50 @@ pre.code-block {
   }
 }
 
+/* Enlaces puente europa.fenix.ninja */
+.bridge-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: var(--text);
+  background: rgba(15, 15, 15, 0.72);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+
+.bridge-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+}
+
+.bridge-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.inline-ext-link {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-decoration: none;
+  margin-left: 0.4rem;
+  white-space: nowrap;
+}
+
+.inline-ext-link:hover {
+  text-decoration: underline;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);

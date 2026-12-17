@@ -704,11 +704,17 @@
   function renderProdCL() {
     document.getElementById('prod-checklist').innerHTML = D.prodItems
       .map(
-        ([txt, t], i) => `
+        ([txt, t], i) => {
+          const extraLink =
+            i === 11
+              ? ` <a href="https://europa.fenix.ninja/herramientas" target="_blank" rel="noopener noreferrer" class="inline-ext-link" onclick="event.stopPropagation()">Clasificar en europa.fenix.ninja ↗</a>`
+              : '';
+          return `
         <label class="${t === 'audit' ? 'subcard-accent' : 'subcard'}" style="display:flex;align-items:flex-start;gap:0.6rem;cursor:pointer;padding:0.75rem 0.9rem;font-size:0.8rem;">
           <input type="checkbox" data-pcl="${i}" ${prodSt[i] ? 'checked' : ''} style="margin-top:2px;"/>
-          <span style="color:var(--text);">${txt}</span>
-        </label>`
+          <span style="color:var(--text);">${txt}${extraLink}</span>
+        </label>`;
+        }
       )
       .join('');
     const done = D.prodItems.filter((_, i) => prodSt[i]).length;
