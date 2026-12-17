@@ -313,6 +313,11 @@
         <div style="font-size:1.02rem;font-weight:700;color:var(--accent);">${rt}</div>
         <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.45rem;">${rtNote}</p>
       </div>`;
+    const recAudio = window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.archRec && window.ROI_AUDIO_DATA.archRec[flow];
+    const recSlot = document.getElementById('rec-audio-slot');
+    if (recAudio && recSlot && window.ROI_AUDIO) {
+      window.ROI_AUDIO.mount(recSlot, recAudio, { compact: true });
+    }
   }
   ['rec-vol', 'rec-comp', 'rec-team', 'rec-flow'].forEach((id) =>
     document.getElementById(id).addEventListener('change', updateRec)
@@ -412,11 +417,20 @@
       el.addEventListener('mouseleave', hideTip);
     });
   }
+  let activeRoiPreset = 'bal';
+  function mountRoiPresetAudio() {
+    const slot = document.getElementById('roi-preset-audio');
+    const audio = window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.roiPresets && window.ROI_AUDIO_DATA.roiPresets[activeRoiPreset];
+    if (slot && audio && window.ROI_AUDIO) {
+      window.ROI_AUDIO.mount(slot, audio, { compact: true });
+    }
+  }
   rIds.forEach((id) => document.getElementById(id).addEventListener('input', updateROI));
   document.querySelectorAll('.roi-pre').forEach((b) =>
     b.addEventListener('click', () => {
       document.querySelectorAll('.roi-pre').forEach((x) => x.classList.remove('active'));
       b.classList.add('active');
+      activeRoiPreset = b.dataset.rpre;
       if (b.dataset.rpre === 'cons') {
         document.getElementById('r-vol').value = 2000;
         document.getElementById('r-auto').value = 30;
@@ -431,9 +445,11 @@
         document.getElementById('r-init').value = 60000;
       }
       updateROI();
+      mountRoiPresetAudio();
     })
   );
   updateROI();
+  mountRoiPresetAudio();
 
   // Cartera editable de casos de uso
   let portfolio = lsGet('portfolio', D.defPortfolio);
@@ -588,6 +604,16 @@
       }
     });
   }
+  if (window.ROI_AUDIO && window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.blockers) {
+    document.querySelectorAll('.blocker-card[data-blocker-audio]').forEach((card) => {
+      const key = Number(card.dataset.blockerAudio);
+      const item = window.ROI_AUDIO_DATA.blockers[key];
+      const slot = card.querySelector('.blocker-audio-slot');
+      if (item && slot) {
+        window.ROI_AUDIO.mount(slot, item, { compact: true, hoverZoneEl: card });
+      }
+    });
+  }
 
   // Roadmap 30-60-90
   let rmState = lsGet('roadmap', {});
@@ -720,7 +746,11 @@
     document.getElementById('ar-score').textContent = `${tot} / 30`;
     const minI = arVals.indexOf(Math.min(...arVals));
     document.getElementById('ar-reco').innerHTML =
-      `<strong style="color:var(--text);">Prioridad inmediata:</strong> reforzar <em class="text-accent">${D.arDims[minI]}</em> (${arVals[minI]}/5).`;
+      `<strong style="color:var(--text);">Prioridad inmediata:</strong> reforzar <em class="text-accent">${D.arDims[minI]}</em> (${arVals[minI]}/5).<div id="radar-audio-slot"></div>`;
+    const radarAudio = window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.radarDims && window.ROI_AUDIO_DATA.radarDims[minI];
+    if (radarAudio && window.ROI_AUDIO) {
+      window.ROI_AUDIO.mount(document.getElementById('radar-audio-slot'), radarAudio, { compact: true });
+    }
 
     const sz = 270, cx = sz / 2, cy = sz / 2, r = 85;
     const pt = (i, v) => {
@@ -800,6 +830,17 @@
         renderPrompts();
       })
     );
+    const pCatSlot = document.getElementById('p-cat-audio');
+    if (pCatSlot && window.ROI_AUDIO && window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.promptCats) {
+      const catAudio = window.ROI_AUDIO_DATA.promptCats[pCat];
+      if (catAudio) {
+        pCatSlot.classList.remove('hidden');
+        window.ROI_AUDIO.mount(pCatSlot, catAudio, { compact: true });
+      } else {
+        pCatSlot.classList.add('hidden');
+        pCatSlot.innerHTML = '';
+      }
+    }
     const q = document.getElementById('p-search').value.toLowerCase();
     const list = D.promptsData.filter(
       (p) => (pCat === 'Todos' || p.cat === pCat) && (!q || (p.title + p.text + p.cat).toLowerCase().includes(q))
@@ -847,13 +888,15 @@
       })
     );
     const q = document.getElementById('g-search').value.toLowerCase();
-    const items = D.glossaryData.filter(
-      (g) => (gFilt === 'Todos' || g.cat === gFilt) && (!q || (g.term + g.what + g.impact + g.example).toLowerCase().includes(q))
-    );
+    const items = D.glossaryData
+      .map((g, origIdx) => ({ ...g, origIdx }))
+      .filter(
+        (g) => (gFilt === 'Todos' || g.cat === gFilt) && (!q || (g.term + g.what + g.impact + g.example).toLowerCase().includes(q))
+      );
     document.getElementById('g-list').innerHTML = items
       .map(
         (g) => `
-        <div class="accordion-item">
+        <div class="accordion-item" data-gidx="${g.origIdx}">
           <button class="accordion-trigger">
             <span class="row-wrap">${g.term} <span class="chip">${g.cat}</span></span>
             <span class="accordion-chevron">▼</span>
@@ -873,12 +916,26 @@
                 <p class="glossary-text">${g.example}</p>
               </div>
             </div>
+            <div class="glossary-audio-wrap" style="padding:0 1rem 1rem;"></div>
           </div>
         </div>`
       )
       .join('');
     document.querySelectorAll('#g-list .accordion-trigger').forEach((b) =>
-      b.addEventListener('click', () => b.parentElement.classList.toggle('open'))
+      b.addEventListener('click', () => {
+        const itemEl = b.parentElement;
+        const willOpen = !itemEl.classList.contains('open');
+        itemEl.classList.toggle('open');
+        if (willOpen) {
+          const idx = Number(itemEl.dataset.gidx);
+          const slot = itemEl.querySelector('.glossary-audio-wrap');
+          const audio = window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.glossary && window.ROI_AUDIO_DATA.glossary[idx];
+          if (slot && audio && !slot.dataset.mounted && window.ROI_AUDIO) {
+            slot.dataset.mounted = '1';
+            window.ROI_AUDIO.mount(slot, audio, { compact: true, hoverZoneEl: itemEl });
+          }
+        }
+      })
     );
   }
   document.getElementById('g-search').addEventListener('input', renderGlossary);

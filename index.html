@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261217e" />
+  <link rel="stylesheet" href="css/styles.css?v=20261217f" />
 </head>
 <body>
   <div id="svg-tooltip" role="tooltip" aria-hidden="true"></div>
@@ -118,21 +118,25 @@
             <h3 class="section-title">Los 4 bloqueos tras el piloto</h3>
           </div>
           <div class="grid grid-2">
-            <div class="subcard">
+            <div class="subcard blocker-card" data-blocker-audio="1" tabindex="0">
               <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">01 // Repeat Tax</div>
               <p style="font-size:0.8rem;color:var(--text-muted);">Modelos, RAG, monitoreo y seguridad dispersos convierten cada nuevo agente en una integración desde cero.</p>
+              <div class="blocker-audio-slot"></div>
             </div>
-            <div class="subcard">
+            <div class="subcard blocker-card" data-blocker-audio="2" tabindex="0">
               <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">02 // Personalización fiable</div>
               <p style="font-size:0.8rem;color:var(--text-muted);">Sin plantillas ni guardrails, las variaciones de entrada provocan respuestas inconsistentes y retrabajo.</p>
+              <div class="blocker-audio-slot"></div>
             </div>
-            <div class="subcard">
+            <div class="subcard blocker-card" data-blocker-audio="3" tabindex="0">
               <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">03 // Escalado y operación</div>
               <p style="font-size:0.8rem;color:var(--text-muted);">La orquestación manual y los runbooks artesanales frenan a los equipos pequeños al crecer el volumen.</p>
+              <div class="blocker-audio-slot"></div>
             </div>
-            <div class="subcard">
+            <div class="subcard blocker-card" data-blocker-audio="4" tabindex="0">
               <div class="mono text-accent" style="font-size:0.76rem;font-weight:700;margin-bottom:0.35rem;">04 // Seguridad tardía</div>
               <p style="font-size:0.8rem;color:var(--text-muted);">Añadir identidad, permisos y gobernanza al final del proyecto bloquea el paso a producción.</p>
+              <div class="blocker-audio-slot"></div>
             </div>
           </div>
         </div>
@@ -251,6 +255,7 @@
           </div>
           <div id="rec-output" class="col-7 grid grid-2"></div>
         </div>
+        <div id="rec-audio-slot" style="margin-top:1rem;"></div>
       </div>
 
       <!-- Comparativa de ecosistemas -->
@@ -386,6 +391,7 @@
               <div id="roi-chart-svg" class="table-wrap"></div>
             </div>
 
+            <div id="roi-preset-audio" style="margin-top:0.25rem;"></div>
             <p class="mono text-subtle" style="font-size:0.7rem;">
               Calibración orientativa: coste base de 0,02 € por tarea simple antes del multiplicador agéntico.
             </p>
@@ -695,6 +701,7 @@
           <input id="p-search" type="text" placeholder="Buscar prompt..." style="max-width:260px;" />
         </div>
         <div id="p-filters" class="row-wrap" style="margin-bottom:1.15rem;"></div>
+        <div id="p-cat-audio" style="margin-bottom:1.15rem;"></div>
         <div id="p-grid" class="grid grid-2"></div>
       </div>
     </section>
@@ -778,9 +785,9 @@
     </div>
   </footer>
 
-  <script src="js/data.js?v=20261217e"></script>
-  <script src="js/audio-data.js?v=20261217e"></script>
-  <script src="js/audio-player.js?v=20261217e"></script>
-  <script src="js/app.js?v=20261217e"></script>
+  <script src="js/data.js?v=20261217f"></script>
+  <script src="js/audio-data.js?v=20261217f"></script>
+  <script src="js/audio-player.js?v=20261217f"></script>
+  <script src="js/app.js?v=20261217f"></script>
 </body>
 </html>

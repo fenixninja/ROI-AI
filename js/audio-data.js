@@ -218,5 +218,201 @@ window.ROI_AUDIO_DATA = {
       script:
         '[confident] Solo tras la firma humana se ejecuta la transacción en el ERP y se cierra el registro en modo solo escritura. [softly] Si mañana llega una auditoría, tienes prueba completa e inviolable de principio a fin.'
     }
+  ],
+
+  blockers: {
+    1: {
+      id: 'blocker-1',
+      title: 'Bloqueo 01 · Repeat Tax',
+      src: 'audio/blocker-1.mp3',
+      script:
+        '[serious] El impuesto de repetición ocurre cuando cada departamento monta su propio agente desde cero. [confident] Sin una plantilla común, el quinto agente te cuesta lo mismo que el primero.'
+    },
+    2: {
+      id: 'blocker-2',
+      title: 'Bloqueo 02 · Personalización fiable',
+      src: 'audio/blocker-2.mp3',
+      script:
+        '[confident] Un piloto funciona con tres ejemplos bonitos... pero en producción llegan entradas sucias y ambiguas. [serious] Sin guardrails y evaluaciones automáticas, el equipo acaba corrigiendo a mano.'
+    },
+    3: {
+      id: 'blocker-3',
+      title: 'Bloqueo 03 · Escalado y operación',
+      src: 'audio/blocker-3.mp3',
+      script:
+        '[dramatic] Lo que funciona con cincuenta consultas al día se rompe con cinco mil. [confident] Los equipos pequeños necesitan runtimes gestionados y automatización, no runbooks artesanales.'
+    },
+    4: {
+      id: 'blocker-4',
+      title: 'Bloqueo 04 · Seguridad tardía',
+      src: 'audio/blocker-4.mp3',
+      script:
+        '[serious] Si dejas la identidad, los permisos y el cumplimiento para el final del proyecto, Legal y Seguridad pararán el lanzamiento. [softly] Diseña la gobernanza desde el día uno.'
+    }
+  },
+
+  archRec: {
+    det: {
+      id: 'arch-det',
+      title: 'Veredicto · Flujo determinista',
+      src: 'audio/arch-det.mp3',
+      script:
+        '[confident] Para reglas fijas y pasos predecibles, no metas un agente. [warmly] Un flujo determinista con código clásico o RPA es cien por ciento predecible, cuesta una fracción mínima y nunca alucina.'
+    },
+    wf: {
+      id: 'arch-wf',
+      title: 'Veredicto · Workflow agéntico',
+      src: 'audio/arch-wf.mp3',
+      script:
+        '[confident] Tu escenario encaja en el punto dulce actual: un workflow agéntico. [warmly] Combinas pasos deterministas con llamadas acotadas al modelo y checkpoints humanos donde hay riesgo.'
+    },
+    multi: {
+      id: 'arch-multi',
+      title: 'Veredicto · Multi-agente',
+      src: 'audio/arch-multi.mp3',
+      script:
+        '[serious] Coordinar varios dominios justifica multi-agente, pero solo después de dominar un primer patrón estable. [dramatic] Exige trazas distribuidas, presupuestos por agente y circuit breakers estrictos.'
+    }
+  },
+
+  roiPresets: {
+    cons: {
+      id: 'roi-cons',
+      title: 'Escenario · Conservador (PYME)',
+      src: 'audio/roi-cons.mp3',
+      script:
+        '[warmly] En una pyme con dos mil tareas al mes y treinta por ciento de automatización, cada euro de plataforma cuenta. [confident] Activar model routing y serverless es clave para lograr un payback sano.'
+    },
+    bal: {
+      id: 'roi-bal',
+      title: 'Escenario · Equilibrado',
+      src: 'audio/roi-bal.mp3',
+      script:
+        '[confident] Con cinco mil tareas mensuales y cuarenta y cinco por ciento de resolución autónoma, el cost-to-serve cae con claridad y el retorno a tres años compensa holgadamente la inversión y el mantenimiento.'
+    },
+    ent: {
+      id: 'roi-ent',
+      title: 'Escenario · Escala Enterprise',
+      src: 'audio/roi-ent.mp3',
+      script:
+        '[dramatic] A veinticinco mil tareas al mes, el efecto escala dispara el ROI... pero un multiplicador agéntico sin control también dispara los tokens. [confident] Aquí prompt caching y routing ahorran miles de euros cada mes.'
+    }
+  },
+
+  radarDims: [
+    {
+      id: 'radar-0',
+      title: 'Prioridad · Trazas inalterables',
+      src: 'audio/radar-0.mp3',
+      script:
+        '[serious] Tu brecha prioritaria son las trazas inalterables. [confident] Saca los logs del proveedor del modelo y guárdalos en un registro append-only firmado con hash para resistir cualquier auditoría.'
+    },
+    {
+      id: 'radar-1',
+      title: 'Prioridad · Minimización PII',
+      src: 'audio/radar-1.mp3',
+      script:
+        '[dramatic] Tu punto más débil es la minimización de datos personales. [confident] Añade una capa determinista de enmascarado de DNI, IBAN y correos antes de enviar ningún prompt al modelo.'
+    },
+    {
+      id: 'radar-2',
+      title: 'Prioridad · Supervisión HITL',
+      src: 'audio/radar-2.mp3',
+      script:
+        '[serious] Necesitas reforzar la supervisión humana. [confident] Define umbrales claros por importe o impacto para que el agente pause y pida aprobación en un clic antes de ejecutar acciones irreversibles.'
+    },
+    {
+      id: 'radar-3',
+      title: 'Prioridad · Clasificación Ley de IA',
+      src: 'audio/radar-3.mp3',
+      script:
+        '[confident] Clasificar tu sistema bajo el Reglamento Europeo de IA es el primer paso para evitar sorpresas legales. [warmly] Abre nuestra suite en europa punto fénix punto ninja para evaluarlo en minutos.'
+    },
+    {
+      id: 'radar-4',
+      title: 'Prioridad · Evals y Red Teaming',
+      src: 'audio/radar-4.mp3',
+      script:
+        '[serious] Sin evaluaciones automáticas estás volando a ciegas en cada cambio de prompt. [confident] Crea un Golden Dataset de casos reales y ataques de inyección que corra en cada pull request.'
+    },
+    {
+      id: 'radar-5',
+      title: 'Prioridad · Límites FinOps',
+      src: 'audio/radar-5.mp3',
+      script:
+        '[dramatic] Operar agentes sin límites FinOps es dejar una tarjeta de crédito abierta a bucles infinitos. [confident] Pon techos diarios de tokens, circuit breakers y alertas de gasto por flujo.'
+    }
+  ],
+
+  promptCats: {
+    'Estrategia y ROI': {
+      id: 'pcat-0',
+      title: 'Categoría · Estrategia y ROI',
+      src: 'audio/pcat-0.mp3',
+      script:
+        '[warmly] Usa estos prompts antes de aprobar presupuesto. [confident] Obligan a aterrizar volumen real, coste humano actual y a descartar agentes cuando un script clásico resuelve el problema mejor.'
+    },
+    'Arquitectura y Spec': {
+      id: 'pcat-1',
+      title: 'Categoría · Arquitectura y Spec',
+      src: 'audio/pcat-1.mp3',
+      script:
+        '[confident] Esta plantilla convierte una idea difusa en una especificación completa de construcción, lanzamiento y gestión con métrica unitaria desde el primer día.'
+    },
+    'System Prompts': {
+      id: 'pcat-2',
+      title: 'Categoría · System Prompts',
+      src: 'audio/pcat-2.mp3',
+      script:
+        '[serious] Un system prompt profesional dedica tanto espacio a lo que el agente tiene prohibido hacer como a su objetivo. [confident] Incluye siempre umbrales humanos y citas obligatorias.'
+    },
+    'Evaluación y Red Teaming': {
+      id: 'pcat-3',
+      title: 'Categoría · Evaluación y Red Teaming',
+      src: 'audio/pcat-3.mp3',
+      script:
+        '[confident] Aquí generas tu Golden Dataset, tu juez automático de groundedness y tus ataques de prompt injection para validar calidad antes de abrir a usuarios reales.'
+    },
+    'Auditoría y Compliance': {
+      id: 'pcat-4',
+      title: 'Categoría · Auditoría y Compliance',
+      src: 'audio/pcat-4.mp3',
+      script:
+        '[warmly] Estos prompts hablan el idioma de Legal y del DPO: checklist preventivo de RGPD y Ley de IA europea, más el esquema JSON de trazabilidad inalterable.'
+    },
+    'DevOps / PR / SRE': {
+      id: 'pcat-5',
+      title: 'Categoría · DevOps, PR y SRE',
+      src: 'audio/pcat-5.mp3',
+      script:
+        '[confident] Úsalos en tu flujo diario de ingeniería para detectar permisos excesivos en pull requests y convertir cada incidente en producción en un nuevo test permanente.'
+    }
+  },
+
+  glossary: [
+    { id: 'gloss-01', title: 'Repeat Tax', src: 'audio/gloss-01.mp3', script: '[serious] El Repeat Tax es el coste oculto de rehacer seguridad, RAG y monitoreo desde cero en cada nuevo agente. [softly] Se vence con una plantilla reutilizable.' },
+    { id: 'gloss-02', title: 'Agentic DevOps', src: 'audio/gloss-02.mp3', script: '[confident] Agentic DevOps lleva agentes a todo tu ciclo de código: planificación, pull requests, pruebas automáticas de regresión y operación SRE.' },
+    { id: 'gloss-03', title: 'MCP (Model Context Protocol)', src: 'audio/gloss-03.mp3', script: '[confident] Eme ce pe es el estándar abierto para conectar modelos con herramientas y datos reales sin atarte a un único proveedor.' },
+    { id: 'gloss-04', title: 'RAG Permission-Aware', src: 'audio/gloss-04.mp3', script: '[serious] Un RAG permission-aware filtra cada documento según los permisos exactos del usuario, evitando que el agente filtre nóminas o contratos restringidos.' },
+    { id: 'gloss-05', title: 'Capa Semántica de Datos', src: 'audio/gloss-05.mp3', script: '[confident] La capa semántica fija una única definición oficial de tus métricas de negocio para que todos los agentes respondan con cifras consistentes.' },
+    { id: 'gloss-06', title: 'Groundedness', src: 'audio/gloss-06.mp3', script: '[confident] Groundedness mide qué porcentaje de lo que afirma tu agente está respaldado literalmente por fuentes verificadas, sin inventar datos.' },
+    { id: 'gloss-07', title: 'Prompt Shields', src: 'audio/gloss-07.mp3', script: '[serious] Los Prompt Shields inspeccionan entradas y documentos adjuntos para frenar ataques de inyección de instrucciones antes de que lleguen al modelo.' },
+    { id: 'gloss-08', title: 'Task Adherence', src: 'audio/gloss-08.mp3', script: '[confident] Task Adherence vigila que tu agente no se salga de su objetivo ni de sus límites cuando recibe preguntas fuera de guion.' },
+    { id: 'gloss-09', title: 'Identidad de Agente', src: 'audio/gloss-09.mp3', script: '[serious] Cada agente necesita su propia identidad auditable con privilegio mínimo, nunca credenciales compartidas de administrador.' },
+    { id: 'gloss-10', title: 'TCO (Total Cost of Ownership)', src: 'audio/gloss-10.mp3', script: '[confident] El TCO suma el coste real completo: desarrollo, tokens, infraestructura, evaluaciones y mantenimiento durante toda la vida del agente.' },
+    { id: 'gloss-11', title: 'Cost-to-Serve', src: 'audio/gloss-11.mp3', script: '[confident] El cost-to-serve mide cuánto cuesta resolver una unidad real de trabajo combinando la parte automatizada y los casos que escalan a humanos.' },
+    { id: 'gloss-12', title: 'Unit Metric', src: 'audio/gloss-12.mp3', script: '[warmly] Una métrica unitaria ata el agente a resultados contables de negocio, como facturas conciliadas o tickets cerrados, no a visitas de chat.' },
+    { id: 'gloss-13', title: 'Serverless', src: 'audio/gloss-13.mp3', script: '[confident] Serverless ejecuta tus agentes bajo demanda sin gestionar servidores, acelerando el payback en equipos pequeños y cargas variables.' },
+    { id: 'gloss-14', title: 'Human-in-the-Loop (HITL)', src: 'audio/gloss-14.mp3', script: '[serious] Human-in-the-Loop detiene el flujo en acciones críticas para que una persona autorizada revise y apruebe antes de ejecutar.' },
+    { id: 'gloss-15', title: 'Append-Only Audit Log', src: 'audio/gloss-15.mp3', script: '[confident] Un log append-only encadena cada evento con firma hash fuera del modelo para que nadie pueda alterar el historial ante una auditoría.' },
+    { id: 'gloss-16', title: 'Circuit Breaker', src: 'audio/gloss-16.mp3', script: '[dramatic] El circuit breaker es el fusible que corta bucles infinitos o picos de tokens antes de que disparen la factura en minutos.' },
+    { id: 'gloss-17', title: 'Golden Dataset', src: 'audio/gloss-17.mp3', script: '[confident] Un Golden Dataset es tu colección versionada de casos reales, ambiguos y adversarios para validar cambios en CI/CD sin probar a ojo.' },
+    { id: 'gloss-18', title: 'LLM-as-a-Judge', src: 'audio/gloss-18.mp3', script: '[confident] LLM-as-a-Judge utiliza un modelo evaluador para puntuar cientos de respuestas diarias según rúbricas claras de calidad y precisión.' },
+    { id: 'gloss-19', title: 'Prompt Caching', src: 'audio/gloss-19.mp3', script: '[warmly] Prompt Caching reutiliza en memoria tus instrucciones base para recortar hasta un setenta y cinco por ciento el coste de tokens repetidos.' },
+    { id: 'gloss-20', title: 'Model Routing', src: 'audio/gloss-20.mp3', script: '[confident] Model Routing envía tareas sencillas a modelos rápidos y baratos, reservando los modelos grandes solo para el razonamiento complejo.' },
+    { id: 'gloss-21', title: 'Confused Deputy', src: 'audio/gloss-21.mp3', script: '[dramatic] Confused Deputy ocurre cuando un usuario sin permisos engaña al agente para abusar de las credenciales globales del orquestador.' },
+    { id: 'gloss-22', title: 'Zero Data Retention', src: 'audio/gloss-22.mp3', script: '[serious] Zero Data Retention garantiza por contrato que el proveedor no almacena tus prompts ni entrena modelos con datos de tu empresa.' },
+    { id: 'gloss-23', title: 'Vendor Lock-in', src: 'audio/gloss-23.mp3', script: '[confident] Evitas el vendor lock-in usando estándares abiertos como eme ce pe, OpenTelemetry y datasets propios en JSONL.' },
+    { id: 'gloss-24', title: 'OpenTelemetry', src: 'audio/gloss-24.mp3', script: '[confident] OpenTelemetry es el estándar abierto que te permite llevar todas las trazas, latencias y costes de tus agentes a tu propia plataforma.' }
   ]
 };

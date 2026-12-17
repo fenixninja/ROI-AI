@@ -105,25 +105,53 @@ def main() -> int:
     total_chars = sum(len(s[1]) for s in scripts)
     print(f"Generating {len(scripts)} audios ({total_chars:,} chars, model={model_id}, voice={voice_id})")
 
-    cost_sum = 0
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    import time
+
+    pending = []
     for filename, script in scripts:
         out_path = OUT_DIR / filename
         if out_path.exists() and out_path.stat().st_size > 1024 and not args.force:
             print(f"  [SKIP] {filename} ({out_path.stat().st_size // 1024} KB)")
-            continue
-        try:
-            audio_bytes, headers = synthesize(api_key, voice_id, model_id, script)
-            out_path.write_bytes(audio_bytes)
-            char_cost = int(headers.get("character-cost", "0") or 0)
-            cost_sum += char_cost
-            print(f"  [OK]   {filename} ({len(audio_bytes) // 1024} KB, cost={char_cost})")
-        except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="replace")
-            print(f"  [ERR]  {filename}: HTTP {e.code} -> {err_body[:300]}", file=sys.stderr)
-            return 1
+        else:
+            pending.append((filename, script, out_path))
 
-    print(f"Done! Total ElevenLabs character-cost reported: {cost_sum:,}")
-    return 0
+    def worker(item):
+        filename, script, out_path = item
+        for attempt in range(3):
+            try:
+                audio_bytes, headers = synthesize(api_key, voice_id, model_id, script)
+                out_path.write_bytes(audio_bytes)
+                char_cost = int(headers.get("character-cost", "0") or 0)
+                return filename, len(audio_bytes) // 1024, char_cost, None
+            except urllib.error.HTTPError as e:
+                if e.code == 429 and attempt < 2:
+                    time.sleep(2 * (attempt + 1))
+                    continue
+                err_body = e.read().decode("utf-8", errors="replace")
+                return filename, 0, 0, f"HTTP {e.code} -> {err_body[:200]}"
+            except Exception as exc:
+                if attempt < 2:
+                    time.sleep(1.5)
+                    continue
+                return filename, 0, 0, str(exc)
+        return filename, 0, 0, "max retries"
+
+    cost_sum = 0
+    errors = 0
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        futs = [pool.submit(worker, it) for it in pending]
+        for fut in as_completed(futs):
+            fn, kb, cc, err = fut.result()
+            if err:
+                print(f"  [ERR]  {fn}: {err}", file=sys.stderr)
+                errors += 1
+            else:
+                cost_sum += cc
+                print(f"  [OK]   {fn} ({kb} KB, cost={cc})", flush=True)
+
+    print(f"Done! Total ElevenLabs character-cost reported: {cost_sum:,} (errors={errors})")
+    return 1 if errors else 0
 
 
 if __name__ == "__main__":

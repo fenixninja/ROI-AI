@@ -250,9 +250,11 @@
     const blocks = buildReelBlocks(clean);
     let showText = false;
     let hoverTimer = null;
+    let isHovered = false;
+    let isFocused = false;
 
     container.innerHTML = `
-      <div class="voice-player ${compact ? 'is-compact' : ''}" data-voice-id="${item.id}">
+      <div class="voice-player ${compact ? 'is-compact' : ''}" data-voice-id="${item.id}" tabindex="0">
         <div class="voice-top">
           <div class="voice-left">
             <button type="button" class="voice-play-btn" aria-label="Reproducir o pausar audio">▶</button>
@@ -384,19 +386,28 @@
       seekRatio(item, ratio);
     });
 
-    // Hover estricto (hold): entra -> reproduce/reanuda; sale -> pausa si no está fijado por Play
-    const hoverTarget = options.hoverZoneEl || root;
-    hoverTarget.addEventListener('mouseenter', () => {
+    // Hover + Focus estricto (hold): entra -> reproduce/reanuda; sale -> pausa si no está fijado por Play
+    function schedulePlay() {
       clearTimeout(hoverTimer);
       hoverTimer = setTimeout(() => {
         if (engine.activeId === item.id && !engine.audio.paused) return;
         playItem(item, { pin: false });
       }, 120);
-    });
-    hoverTarget.addEventListener('mouseleave', () => {
+    }
+    function maybePause() {
       clearTimeout(hoverTimer);
-      if (engine.activeId === item.id && engine.pinnedId !== item.id) {
+      if (!isHovered && !isFocused && engine.activeId === item.id && engine.pinnedId !== item.id) {
         pauseItem(item.id, { clearPin: false });
+      }
+    }
+    const hoverTarget = options.hoverZoneEl || root;
+    hoverTarget.addEventListener('mouseenter', () => { isHovered = true; schedulePlay(); });
+    hoverTarget.addEventListener('mouseleave', () => { isHovered = false; maybePause(); });
+    hoverTarget.addEventListener('focusin', () => { isFocused = true; schedulePlay(); });
+    hoverTarget.addEventListener('focusout', (e) => {
+      if (!hoverTarget.contains(e.relatedTarget)) {
+        isFocused = false;
+        maybePause();
       }
     });
 
