@@ -90,6 +90,7 @@
       tabPanels.forEach((p) => p.classList.remove('active'));
       const panel = document.getElementById('tab-' + b.dataset.tab);
       if (panel) panel.classList.add('active');
+      if (window.ROI_AUDIO) window.ROI_AUDIO.pauseAll();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     })
   );
@@ -508,7 +509,7 @@
   });
   renderPortfolio();
 
-  // Sprint IA 5 días (Lunes → Viernes)
+  // Sprint IA 5 días (Lunes → Viernes + micro-cápsula de voz en hover estricto)
   let sprintIdx = 3; // Jueves · Prototipar activo por defecto
   function renderSprint() {
     const wrap = document.getElementById('sprint-list');
@@ -523,15 +524,25 @@
             <div class="sprint-detail">
               <div>${d.focus}</div>
               <span class="sprint-deliverable">Entregable: ${d.deliverable}</span>
+              <div class="sprint-audio-slot" data-sprint-audio="${i}"></div>
             </div>
           </div>
         </div>`
       )
       .join('');
 
+    const sprintAudios = (window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.sprint) || [];
     wrap.querySelectorAll('.sprint-row').forEach((row) => {
+      const idx = Number(row.dataset.sprint);
+      const slot = row.querySelector('.sprint-audio-slot');
+      if (slot && sprintAudios[idx] && window.ROI_AUDIO) {
+        window.ROI_AUDIO.mount(slot, sprintAudios[idx], {
+          compact: true,
+          hoverZoneEl: row,
+        });
+      }
+
       const activate = () => {
-        const idx = Number(row.dataset.sprint);
         if (sprintIdx !== idx) {
           sprintIdx = idx;
           wrap.querySelectorAll('.sprint-row').forEach((r, ri) => r.classList.toggle('active', ri === sprintIdx));
@@ -548,6 +559,15 @@
     });
   }
   renderSprint();
+
+  // Montar reproductores de voz Fenix en las 6 pestañas
+  if (window.ROI_AUDIO && window.ROI_AUDIO_DATA && window.ROI_AUDIO_DATA.tabs) {
+    document.querySelectorAll('.roi-audio-slot[data-audio-tab]').forEach((slot) => {
+      const key = slot.dataset.audioTab;
+      const item = window.ROI_AUDIO_DATA.tabs[key];
+      if (item) window.ROI_AUDIO.mount(slot, item, { compact: false });
+    });
+  }
 
   // Roadmap 30-60-90
   let rmState = lsGet('roadmap', {});
