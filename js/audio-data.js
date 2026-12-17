@@ -293,9 +293,9 @@ window.ROI_AUDIO_DATA = {
     ent: {
       id: 'roi-ent',
       title: 'Escenario · Escala Enterprise',
-      src: 'audio/roi-ent.mp3',
+      src: 'audio/roi-ent.mp3?v=2',
       script:
-        '[dramatic] A veinticinco mil tareas al mes, el efecto escala dispara el ROI... pero un multiplicador agéntico sin control también dispara los tokens. [confident] Aquí prompt caching y routing ahorran miles de euros cada mes.'
+        '[dramatic] A veinticinco mil tareas al mes, el efecto escala dispara el retorno... pero un multiplicador agéntico sin control también dispara los tokens. [confident] Aquí prompt caching y routing ahorran miles de euros cada mes.'
     }
   },
 
