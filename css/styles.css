@@ -119,6 +119,14 @@ h4 {
   flex-shrink: 0;
 }
 
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .brand-dot {
   width: 9px;
   height: 9px;
