@@ -17,29 +17,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261217h" />
+  <link rel="stylesheet" href="css/styles.css?v=20261218b" />
 </head>
 <body>
   <div id="svg-tooltip" role="tooltip" aria-hidden="true"></div>
 
-  <!-- HEADER STICKY -->
+  <!-- HEADER STICKY COMPACTO (<=64px estilo europa.fenix.ninja) -->
   <header class="site-header">
-    <div class="container">
-      <div class="header-top">
-        <div class="brand-wrap">
-          <a href="#top" class="brand-link">
-            <span class="brand-dot"></span>
-            <span>ROI-AI <span class="text-accent">//</span> CORPORATE.FENIX.NINJA</span>
-          </a>
-          <span class="brand-sub">Arquitectura, FinOps y gobernanza para pasar de pilotos a producción rentable</span>
-        </div>
-        <div class="header-meta">
-          <span class="chip chip-accent">BUILD · LAUNCH · MANAGE</span>
-          <span class="chip">EU AI Act &amp; FinOps</span>
-        </div>
-      </div>
+    <div class="container header-bar">
+      <a href="#top" class="brand-link">
+        <span class="brand-dot"></span>
+        <span>ROI-AI <span class="text-accent">//</span> CORPORATE.FENIX.NINJA</span>
+      </a>
 
-      <nav class="nav-tabs" role="tablist" aria-label="Navegación principal">
+      <nav id="roi-nav" class="nav-tabs" role="tablist" aria-label="Navegación principal">
         <button class="nav-tab active" data-tab="resumen" role="tab" aria-selected="true">01 // Resumen</button>
         <button class="nav-tab" data-tab="arquitectura" role="tab" aria-selected="false">02 // Arquitectura</button>
         <button class="nav-tab" data-tab="roi" role="tab" aria-selected="false">03 // Simulador ROI</button>
@@ -47,6 +38,11 @@
         <button class="nav-tab" data-tab="prompts" role="tab" aria-selected="false">05 // Prompts</button>
         <button class="nav-tab" data-tab="conceptos" role="tab" aria-selected="false">06 // Glosario y Quiz</button>
       </nav>
+
+      <button id="mobile-menu-btn" type="button" class="menu-toggle" aria-label="Abrir secciones" aria-expanded="false">
+        <span id="mobile-active-tab">01 // Resumen</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
     </div>
   </header>
 
@@ -789,6 +785,25 @@
   <script src="js/data.js?v=20261217f"></script>
   <script src="js/audio-data.js?v=20261217g"></script>
   <script src="js/audio-player.js?v=20261217h"></script>
-  <script src="js/app.js?v=20261218a"></script>
+  <script src="js/app.js?v=20261218b"></script>
+  <script>
+    (() => {
+      const btn = document.getElementById('mobile-menu-btn');
+      const nav = document.getElementById('roi-nav');
+      const lbl = document.getElementById('mobile-active-tab');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', () => {
+        const open = nav.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+      nav.addEventListener('click', (e) => {
+        const tab = e.target.closest('.nav-tab');
+        if (!tab) return;
+        if (lbl) lbl.textContent = tab.textContent.trim();
+        nav.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    })();
+  </script>
 </body>
 </html>
