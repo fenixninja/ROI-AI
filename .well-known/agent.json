@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-22",
+  "policy": {
+    "mode": "open-geo",
+    "no_cloaking": true,
+    "no_hidden_prompts": true,
+    "zero_exfiltration_mcp": true
+  },
+  "discovery_standards": [
+    "robots.txt",
+    "sitemap.xml",
+    "llms.txt",
+    "llms-full.txt",
+    "schema.org-jsonld",
+    "mcp"
+  ],
+  "name": "ROI-AI — FinOps y Simulador de ROI a 36 Meses para Apps y Agentes de IA",
+  "author": {
+    "name": "Fénix Ríos Benítez",
+    "handle": "fenix.ninja",
+    "url": "https://fenix.ninja/",
+    "github": "https://github.com/fenixninja",
+    "linkedin": "https://linkedin.com/in/fenixbinario",
+    "twitter": "https://twitter.com/fenixbinario"
+  },
+  "description": "Marco ejecutivo, simulador FinOps a 36 meses, metodología BUILD-LAUNCH-MANAGE, Sprint IA de 5 días y auditoría RGPD / EU AI Act.",
+  "url": "https://roi-ai.fenix.ninja/",
+  "llms_txt": "https://roi-ai.fenix.ninja/llms.txt",
+  "llms_full_txt": "https://roi-ai.fenix.ninja/llms-full.txt",
+  "mcp_server": {
+    "id": "corporate-ai-mcp",
+    "repository": "https://github.com/fenixninja/corporate-ai-mcp",
+    "command": "npx -y github:fenixninja/corporate-ai-mcp",
+    "transport": "stdio"
+  }
+}
