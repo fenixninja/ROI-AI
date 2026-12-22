@@ -1,0 +1,76 @@
+{
+  "text": "Escudos de entrada que frenan instrucciones maliciosas escondidas antes de que lleguen al modelo.",
+  "duration": 5.52,
+  "words": [
+    {
+      "word": "Escudos",
+      "start": 0.274,
+      "end": 0.56
+    },
+    {
+      "word": "de",
+      "start": 0.64,
+      "end": 0.68
+    },
+    {
+      "word": "entrada",
+      "start": 0.72,
+      "end": 1.12
+    },
+    {
+      "word": "que",
+      "start": 1.16,
+      "end": 1.2
+    },
+    {
+      "word": "frenan",
+      "start": 1.36,
+      "end": 1.68
+    },
+    {
+      "word": "instrucciones",
+      "start": 1.8,
+      "end": 2.32
+    },
+    {
+      "word": "maliciosas",
+      "start": 2.4,
+      "end": 2.88
+    },
+    {
+      "word": "escondidas",
+      "start": 2.96,
+      "end": 3.68
+    },
+    {
+      "word": "antes",
+      "start": 3.88,
+      "end": 4.08
+    },
+    {
+      "word": "de",
+      "start": 4.12,
+      "end": 4.16
+    },
+    {
+      "word": "que",
+      "start": 4.24,
+      "end": 4.32
+    },
+    {
+      "word": "lleguen",
+      "start": 4.4,
+      "end": 4.64
+    },
+    {
+      "word": "al",
+      "start": 4.72,
+      "end": 4.8
+    },
+    {
+      "word": "modelo.",
+      "start": 5.0,
+      "end": 5.52
+    }
+  ]
+}

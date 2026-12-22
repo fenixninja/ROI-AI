@@ -1,0 +1,156 @@
+{
+  "text": "A veces la decisión más brillante de inteligencia artificial... es no usar inteligencia artificial. Si las reglas son fijas, un script clásico es cien veces más barato y nunca inventa.",
+  "duration": 12.16,
+  "words": [
+    {
+      "word": "A",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "veces",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "word": "la",
+      "start": 0.64,
+      "end": 0.72
+    },
+    {
+      "word": "decisión",
+      "start": 0.8,
+      "end": 1.28
+    },
+    {
+      "word": "más",
+      "start": 1.36,
+      "end": 1.6
+    },
+    {
+      "word": "brillante",
+      "start": 1.64,
+      "end": 2.16
+    },
+    {
+      "word": "de",
+      "start": 2.2,
+      "end": 2.24
+    },
+    {
+      "word": "inteligencia",
+      "start": 2.32,
+      "end": 2.8
+    },
+    {
+      "word": "artificial...",
+      "start": 2.88,
+      "end": 3.72
+    },
+    {
+      "word": "es",
+      "start": 3.92,
+      "end": 4.08
+    },
+    {
+      "word": "no",
+      "start": 4.24,
+      "end": 4.32
+    },
+    {
+      "word": "usar",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "word": "inteligencia",
+      "start": 4.8,
+      "end": 5.28
+    },
+    {
+      "word": "artificial.",
+      "start": 5.36,
+      "end": 6.2
+    },
+    {
+      "word": "Si",
+      "start": 6.56,
+      "end": 6.64
+    },
+    {
+      "word": "las",
+      "start": 6.72,
+      "end": 6.8
+    },
+    {
+      "word": "reglas",
+      "start": 6.88,
+      "end": 7.12
+    },
+    {
+      "word": "son",
+      "start": 7.24,
+      "end": 7.36
+    },
+    {
+      "word": "fijas,",
+      "start": 7.413,
+      "end": 8.0
+    },
+    {
+      "word": "un",
+      "start": 8.08,
+      "end": 8.16
+    },
+    {
+      "word": "script",
+      "start": 8.36,
+      "end": 8.56
+    },
+    {
+      "word": "clásico",
+      "start": 8.64,
+      "end": 9.12
+    },
+    {
+      "word": "es",
+      "start": 9.24,
+      "end": 9.36
+    },
+    {
+      "word": "cien",
+      "start": 9.44,
+      "end": 9.6
+    },
+    {
+      "word": "veces",
+      "start": 9.68,
+      "end": 10.0
+    },
+    {
+      "word": "más",
+      "start": 10.08,
+      "end": 10.16
+    },
+    {
+      "word": "barato",
+      "start": 10.24,
+      "end": 10.8
+    },
+    {
+      "word": "y",
+      "start": 10.88,
+      "end": 10.96
+    },
+    {
+      "word": "nunca",
+      "start": 11.04,
+      "end": 11.36
+    },
+    {
+      "word": "inventa.",
+      "start": 11.44,
+      "end": 12.16
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "text": "¡Diste en el punto dulce! Un flujo agéntico mezcla pasos fijos con llamadas acotadas al modelo y pausas humanas donde hay riesgo.",
+  "duration": 8.64,
+  "words": [
+    {
+      "word": "¡Diste",
+      "start": 0.08,
+      "end": 0.48
+    },
+    {
+      "word": "en",
+      "start": 0.52,
+      "end": 0.56
+    },
+    {
+      "word": "el",
+      "start": 0.68,
+      "end": 0.8
+    },
+    {
+      "word": "punto",
+      "start": 0.84,
+      "end": 1.2
+    },
+    {
+      "word": "dulce!",
+      "start": 1.24,
+      "end": 1.96
+    },
+    {
+      "word": "Un",
+      "start": 2.24,
+      "end": 2.32
+    },
+    {
+      "word": "flujo",
+      "start": 2.4,
+      "end": 2.64
+    },
+    {
+      "word": "agéntico",
+      "start": 2.72,
+      "end": 3.2
+    },
+    {
+      "word": "mezcla",
+      "start": 3.32,
+      "end": 3.68
+    },
+    {
+      "word": "pasos",
+      "start": 3.8,
+      "end": 4.0
+    },
+    {
+      "word": "fijos",
+      "start": 4.08,
+      "end": 4.48
+    },
+    {
+      "word": "con",
+      "start": 4.56,
+      "end": 4.64
+    },
+    {
+      "word": "llamadas",
+      "start": 4.68,
+      "end": 5.04
+    },
+    {
+      "word": "acotadas",
+      "start": 5.12,
+      "end": 5.6
+    },
+    {
+      "word": "al",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "word": "modelo",
+      "start": 6.08,
+      "end": 6.4
+    },
+    {
+      "word": "y",
+      "start": 6.48,
+      "end": 6.56
+    },
+    {
+      "word": "pausas",
+      "start": 6.64,
+      "end": 6.96
+    },
+    {
+      "word": "humanas",
+      "start": 7.12,
+      "end": 7.44
+    },
+    {
+      "word": "donde",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "word": "hay",
+      "start": 7.84,
+      "end": 7.92
+    },
+    {
+      "word": "riesgo.",
+      "start": 8.0,
+      "end": 8.64
+    }
+  ]
+}

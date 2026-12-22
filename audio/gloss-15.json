@@ -1,0 +1,76 @@
+{
+  "text": "Un diario firmado que solo deja añadir páginas, nunca arrancar ni borrar lo pasado.",
+  "duration": 5.76,
+  "words": [
+    {
+      "word": "Un",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "diario",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "word": "firmado",
+      "start": 0.68,
+      "end": 1.04
+    },
+    {
+      "word": "que",
+      "start": 1.12,
+      "end": 1.28
+    },
+    {
+      "word": "solo",
+      "start": 1.36,
+      "end": 1.6
+    },
+    {
+      "word": "deja",
+      "start": 1.68,
+      "end": 1.92
+    },
+    {
+      "word": "añadir",
+      "start": 2.0,
+      "end": 2.32
+    },
+    {
+      "word": "páginas,",
+      "start": 2.4,
+      "end": 3.16
+    },
+    {
+      "word": "nunca",
+      "start": 3.36,
+      "end": 3.68
+    },
+    {
+      "word": "arrancar",
+      "start": 3.76,
+      "end": 4.32
+    },
+    {
+      "word": "ni",
+      "start": 4.4,
+      "end": 4.48
+    },
+    {
+      "word": "borrar",
+      "start": 4.6,
+      "end": 4.88
+    },
+    {
+      "word": "lo",
+      "start": 4.96,
+      "end": 5.04
+    },
+    {
+      "word": "pasado.",
+      "start": 5.12,
+      "end": 5.76
+    }
+  ]
+}

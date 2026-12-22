@@ -1,0 +1,101 @@
+{
+  "text": "El impuesto de repetición es pagar la misma obra en cada agente nuevo. Se cura con una plantilla reutilizable.",
+  "duration": 7.36,
+  "words": [
+    {
+      "word": "El",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "impuesto",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "word": "de",
+      "start": 0.72,
+      "end": 0.76
+    },
+    {
+      "word": "repetición",
+      "start": 0.8,
+      "end": 1.52
+    },
+    {
+      "word": "es",
+      "start": 1.68,
+      "end": 1.84
+    },
+    {
+      "word": "pagar",
+      "start": 1.92,
+      "end": 2.16
+    },
+    {
+      "word": "la",
+      "start": 2.24,
+      "end": 2.4
+    },
+    {
+      "word": "misma",
+      "start": 2.52,
+      "end": 2.72
+    },
+    {
+      "word": "obra",
+      "start": 2.8,
+      "end": 3.12
+    },
+    {
+      "word": "en",
+      "start": 3.24,
+      "end": 3.36
+    },
+    {
+      "word": "cada",
+      "start": 3.44,
+      "end": 3.68
+    },
+    {
+      "word": "agente",
+      "start": 3.76,
+      "end": 4.08
+    },
+    {
+      "word": "nuevo.",
+      "start": 4.16,
+      "end": 4.68
+    },
+    {
+      "word": "Se",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "word": "cura",
+      "start": 5.28,
+      "end": 5.44
+    },
+    {
+      "word": "con",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "word": "una",
+      "start": 5.68,
+      "end": 5.76
+    },
+    {
+      "word": "plantilla",
+      "start": 5.84,
+      "end": 6.32
+    },
+    {
+      "word": "reutilizable.",
+      "start": 6.4,
+      "end": 7.36
+    }
+  ]
+}

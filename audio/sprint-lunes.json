@@ -1,0 +1,161 @@
+{
+  "text": "El lunes guardamos el teclado... toca entender el negocio. Mide cuánto cuesta hoy cada tarea, dónde se atasca la gente y qué cifra dirá en serio si esto mereció la pena.",
+  "duration": 10.4,
+  "words": [
+    {
+      "word": "El",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "lunes",
+      "start": 0.24,
+      "end": 0.56
+    },
+    {
+      "word": "guardamos",
+      "start": 0.68,
+      "end": 1.04
+    },
+    {
+      "word": "el",
+      "start": 1.08,
+      "end": 1.12
+    },
+    {
+      "word": "teclado...",
+      "start": 1.2,
+      "end": 1.88
+    },
+    {
+      "word": "toca",
+      "start": 2.08,
+      "end": 2.4
+    },
+    {
+      "word": "entender",
+      "start": 2.48,
+      "end": 2.88
+    },
+    {
+      "word": "el",
+      "start": 2.92,
+      "end": 2.96
+    },
+    {
+      "word": "negocio.",
+      "start": 3.04,
+      "end": 3.68
+    },
+    {
+      "word": "Mide",
+      "start": 4.0,
+      "end": 4.24
+    },
+    {
+      "word": "cuánto",
+      "start": 4.32,
+      "end": 4.64
+    },
+    {
+      "word": "cuesta",
+      "start": 4.68,
+      "end": 4.96
+    },
+    {
+      "word": "hoy",
+      "start": 5.04,
+      "end": 5.2
+    },
+    {
+      "word": "cada",
+      "start": 5.24,
+      "end": 5.44
+    },
+    {
+      "word": "tarea,",
+      "start": 5.52,
+      "end": 6.0
+    },
+    {
+      "word": "dónde",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "word": "se",
+      "start": 6.44,
+      "end": 6.48
+    },
+    {
+      "word": "atasca",
+      "start": 6.56,
+      "end": 6.88
+    },
+    {
+      "word": "la",
+      "start": 6.92,
+      "end": 6.96
+    },
+    {
+      "word": "gente",
+      "start": 7.04,
+      "end": 7.52
+    },
+    {
+      "word": "y",
+      "start": 7.6,
+      "end": 7.68
+    },
+    {
+      "word": "qué",
+      "start": 7.76,
+      "end": 7.92
+    },
+    {
+      "word": "cifra",
+      "start": 7.96,
+      "end": 8.24
+    },
+    {
+      "word": "dirá",
+      "start": 8.32,
+      "end": 8.533
+    },
+    {
+      "word": "en",
+      "start": 8.587,
+      "end": 8.64
+    },
+    {
+      "word": "serio",
+      "start": 8.72,
+      "end": 9.04
+    },
+    {
+      "word": "si",
+      "start": 9.12,
+      "end": 9.2
+    },
+    {
+      "word": "esto",
+      "start": 9.28,
+      "end": 9.52
+    },
+    {
+      "word": "mereció",
+      "start": 9.64,
+      "end": 9.84
+    },
+    {
+      "word": "la",
+      "start": 9.92,
+      "end": 10.0
+    },
+    {
+      "word": "pena.",
+      "start": 10.08,
+      "end": 10.4
+    }
+  ]
+}

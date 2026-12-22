@@ -1,0 +1,111 @@
+{
+  "text": "Tu prioridad son los registros inalterables. Sácalos del proveedor del modelo y guárdalos firmados en modo solo escritura para cualquier auditoría.",
+  "duration": 9.04,
+  "words": [
+    {
+      "word": "Tu",
+      "start": 0.137,
+      "end": 0.16
+    },
+    {
+      "word": "prioridad",
+      "start": 0.28,
+      "end": 0.72
+    },
+    {
+      "word": "son",
+      "start": 0.8,
+      "end": 0.88
+    },
+    {
+      "word": "los",
+      "start": 0.96,
+      "end": 1.12
+    },
+    {
+      "word": "registros",
+      "start": 1.32,
+      "end": 1.68
+    },
+    {
+      "word": "inalterables.",
+      "start": 1.84,
+      "end": 2.64
+    },
+    {
+      "word": "Sácalos",
+      "start": 3.12,
+      "end": 3.6
+    },
+    {
+      "word": "del",
+      "start": 3.68,
+      "end": 3.76
+    },
+    {
+      "word": "proveedor",
+      "start": 3.88,
+      "end": 4.24
+    },
+    {
+      "word": "del",
+      "start": 4.32,
+      "end": 4.4
+    },
+    {
+      "word": "modelo",
+      "start": 4.64,
+      "end": 4.88
+    },
+    {
+      "word": "y",
+      "start": 4.96,
+      "end": 5.12
+    },
+    {
+      "word": "guárdalos",
+      "start": 5.2,
+      "end": 5.6
+    },
+    {
+      "word": "firmados",
+      "start": 5.68,
+      "end": 6.16
+    },
+    {
+      "word": "en",
+      "start": 6.24,
+      "end": 6.32
+    },
+    {
+      "word": "modo",
+      "start": 6.4,
+      "end": 6.64
+    },
+    {
+      "word": "solo",
+      "start": 6.72,
+      "end": 6.88
+    },
+    {
+      "word": "escritura",
+      "start": 7.0,
+      "end": 7.52
+    },
+    {
+      "word": "para",
+      "start": 7.64,
+      "end": 7.76
+    },
+    {
+      "word": "cualquier",
+      "start": 7.84,
+      "end": 8.16
+    },
+    {
+      "word": "auditoría.",
+      "start": 8.24,
+      "end": 9.04
+    }
+  ]
+}

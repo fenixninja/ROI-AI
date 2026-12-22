@@ -1,0 +1,321 @@
+{
+  "text": "¿Cuántas reuniones eternas se atascan porque negocio e ingeniería usan la misma palabra para dos cosas distintas? Demasiadas. Aquí lo traducimos con analogías fáciles: el modelo es el motor, las herramientas son el navegador, la traza es la caja negra y el fusible eléctrico evita sustos en la factura. Recorre los veinticuatro términos y ponte a prueba con las seis preguntas del final.",
+  "duration": 24.24,
+  "words": [
+    {
+      "word": "¿Cuántas",
+      "start": 0.067,
+      "end": 0.4
+    },
+    {
+      "word": "reuniones",
+      "start": 0.48,
+      "end": 0.96
+    },
+    {
+      "word": "eternas",
+      "start": 1.08,
+      "end": 1.44
+    },
+    {
+      "word": "se",
+      "start": 1.52,
+      "end": 1.6
+    },
+    {
+      "word": "atascan",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "word": "porque",
+      "start": 2.16,
+      "end": 2.48
+    },
+    {
+      "word": "negocio",
+      "start": 2.64,
+      "end": 3.12
+    },
+    {
+      "word": "e",
+      "start": 3.16,
+      "end": 3.2
+    },
+    {
+      "word": "ingeniería",
+      "start": 3.36,
+      "end": 4.0
+    },
+    {
+      "word": "usan",
+      "start": 4.16,
+      "end": 4.32
+    },
+    {
+      "word": "la",
+      "start": 4.4,
+      "end": 4.56
+    },
+    {
+      "word": "misma",
+      "start": 4.68,
+      "end": 4.88
+    },
+    {
+      "word": "palabra",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "word": "para",
+      "start": 5.44,
+      "end": 5.52
+    },
+    {
+      "word": "dos",
+      "start": 5.64,
+      "end": 5.76
+    },
+    {
+      "word": "cosas",
+      "start": 5.84,
+      "end": 6.0
+    },
+    {
+      "word": "distintas?",
+      "start": 6.08,
+      "end": 6.84
+    },
+    {
+      "word": "Demasiadas.",
+      "start": 7.12,
+      "end": 8.16
+    },
+    {
+      "word": "Aquí",
+      "start": 8.4,
+      "end": 8.6
+    },
+    {
+      "word": "lo",
+      "start": 8.64,
+      "end": 8.72
+    },
+    {
+      "word": "traducimos",
+      "start": 8.84,
+      "end": 9.28
+    },
+    {
+      "word": "con",
+      "start": 9.36,
+      "end": 9.44
+    },
+    {
+      "word": "analogías",
+      "start": 9.52,
+      "end": 10.0
+    },
+    {
+      "word": "fáciles:",
+      "start": 10.08,
+      "end": 10.96
+    },
+    {
+      "word": "el",
+      "start": 11.04,
+      "end": 11.12
+    },
+    {
+      "word": "modelo",
+      "start": 11.36,
+      "end": 11.6
+    },
+    {
+      "word": "es",
+      "start": 11.68,
+      "end": 11.84
+    },
+    {
+      "word": "el",
+      "start": 11.88,
+      "end": 11.92
+    },
+    {
+      "word": "motor,",
+      "start": 12.0,
+      "end": 12.64
+    },
+    {
+      "word": "las",
+      "start": 12.72,
+      "end": 12.8
+    },
+    {
+      "word": "herramientas",
+      "start": 12.84,
+      "end": 13.52
+    },
+    {
+      "word": "son",
+      "start": 13.6,
+      "end": 13.68
+    },
+    {
+      "word": "el",
+      "start": 13.72,
+      "end": 13.76
+    },
+    {
+      "word": "navegador,",
+      "start": 13.84,
+      "end": 14.72
+    },
+    {
+      "word": "la",
+      "start": 14.8,
+      "end": 14.88
+    },
+    {
+      "word": "traza",
+      "start": 14.96,
+      "end": 15.36
+    },
+    {
+      "word": "es",
+      "start": 15.44,
+      "end": 15.6
+    },
+    {
+      "word": "la",
+      "start": 15.64,
+      "end": 15.68
+    },
+    {
+      "word": "caja",
+      "start": 15.76,
+      "end": 16.0
+    },
+    {
+      "word": "negra",
+      "start": 16.08,
+      "end": 16.48
+    },
+    {
+      "word": "y",
+      "start": 16.52,
+      "end": 16.56
+    },
+    {
+      "word": "el",
+      "start": 16.6,
+      "end": 16.64
+    },
+    {
+      "word": "fusible",
+      "start": 16.72,
+      "end": 17.12
+    },
+    {
+      "word": "eléctrico",
+      "start": 17.2,
+      "end": 17.76
+    },
+    {
+      "word": "evita",
+      "start": 17.88,
+      "end": 18.24
+    },
+    {
+      "word": "sustos",
+      "start": 18.28,
+      "end": 18.64
+    },
+    {
+      "word": "en",
+      "start": 18.68,
+      "end": 18.72
+    },
+    {
+      "word": "la",
+      "start": 18.76,
+      "end": 18.8
+    },
+    {
+      "word": "factura.",
+      "start": 18.88,
+      "end": 19.84
+    },
+    {
+      "word": "Recorre",
+      "start": 19.92,
+      "end": 20.24
+    },
+    {
+      "word": "los",
+      "start": 20.32,
+      "end": 20.4
+    },
+    {
+      "word": "veinticuatro",
+      "start": 20.48,
+      "end": 20.88
+    },
+    {
+      "word": "términos",
+      "start": 21.04,
+      "end": 21.6
+    },
+    {
+      "word": "y",
+      "start": 21.68,
+      "end": 21.76
+    },
+    {
+      "word": "ponte",
+      "start": 21.84,
+      "end": 22.08
+    },
+    {
+      "word": "a",
+      "start": 22.12,
+      "end": 22.16
+    },
+    {
+      "word": "prueba",
+      "start": 22.2,
+      "end": 22.48
+    },
+    {
+      "word": "con",
+      "start": 22.56,
+      "end": 22.64
+    },
+    {
+      "word": "las",
+      "start": 22.72,
+      "end": 22.8
+    },
+    {
+      "word": "seis",
+      "start": 22.88,
+      "end": 23.04
+    },
+    {
+      "word": "preguntas",
+      "start": 23.12,
+      "end": 23.52
+    },
+    {
+      "word": "del",
+      "start": 23.6,
+      "end": 23.68
+    },
+    {
+      "word": "final.",
+      "start": 23.76,
+      "end": 24.24
+    }
+  ]
+}

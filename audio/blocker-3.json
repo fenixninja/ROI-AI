@@ -1,0 +1,106 @@
+{
+  "text": "¿Te funciona con cincuenta consultas al día? Espérate a recibir cinco mil. Los equipos pequeños necesitan automatización, no manuales artesanales.",
+  "duration": 10.24,
+  "words": [
+    {
+      "word": "¿Te",
+      "start": 0.114,
+      "end": 0.16
+    },
+    {
+      "word": "funciona",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "word": "con",
+      "start": 0.72,
+      "end": 0.88
+    },
+    {
+      "word": "cincuenta",
+      "start": 0.96,
+      "end": 1.36
+    },
+    {
+      "word": "consultas",
+      "start": 1.44,
+      "end": 1.92
+    },
+    {
+      "word": "al",
+      "start": 2.0,
+      "end": 2.08
+    },
+    {
+      "word": "día?",
+      "start": 2.2,
+      "end": 2.6
+    },
+    {
+      "word": "Espérate",
+      "start": 3.147,
+      "end": 3.52
+    },
+    {
+      "word": "a",
+      "start": 3.56,
+      "end": 3.6
+    },
+    {
+      "word": "recibir",
+      "start": 3.72,
+      "end": 4.08
+    },
+    {
+      "word": "cinco",
+      "start": 4.16,
+      "end": 4.48
+    },
+    {
+      "word": "mil.",
+      "start": 4.56,
+      "end": 5.16
+    },
+    {
+      "word": "Los",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "word": "equipos",
+      "start": 5.68,
+      "end": 6.0
+    },
+    {
+      "word": "pequeños",
+      "start": 6.08,
+      "end": 6.48
+    },
+    {
+      "word": "necesitan",
+      "start": 6.52,
+      "end": 7.04
+    },
+    {
+      "word": "automatización,",
+      "start": 7.2,
+      "end": 8.32
+    },
+    {
+      "word": "no",
+      "start": 8.4,
+      "end": 8.56
+    },
+    {
+      "word": "manuales",
+      "start": 8.64,
+      "end": 9.12
+    },
+    {
+      "word": "artesanales.",
+      "start": 9.2,
+      "end": 10.24
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "text": "¡Alto ahí! Dos mil cuatrocientos euros superan el tope automático. En vez de soltar dinero, el agente pide aprobación humana como buen chico.",
+  "duration": 9.12,
+  "words": [
+    {
+      "word": "¡Alto",
+      "start": 0.069,
+      "end": 0.4
+    },
+    {
+      "word": "ahí!",
+      "start": 0.48,
+      "end": 0.8
+    },
+    {
+      "word": "Dos",
+      "start": 1.2,
+      "end": 1.28
+    },
+    {
+      "word": "mil",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "word": "cuatrocientos",
+      "start": 1.6,
+      "end": 2.16
+    },
+    {
+      "word": "euros",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "word": "superan",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "el",
+      "start": 3.08,
+      "end": 3.12
+    },
+    {
+      "word": "tope",
+      "start": 3.28,
+      "end": 3.44
+    },
+    {
+      "word": "automático.",
+      "start": 3.52,
+      "end": 4.36
+    },
+    {
+      "word": "En",
+      "start": 4.64,
+      "end": 4.72
+    },
+    {
+      "word": "vez",
+      "start": 4.8,
+      "end": 4.88
+    },
+    {
+      "word": "de",
+      "start": 4.92,
+      "end": 4.96
+    },
+    {
+      "word": "soltar",
+      "start": 5.04,
+      "end": 5.36
+    },
+    {
+      "word": "dinero,",
+      "start": 5.44,
+      "end": 6.0
+    },
+    {
+      "word": "el",
+      "start": 6.08,
+      "end": 6.16
+    },
+    {
+      "word": "agente",
+      "start": 6.24,
+      "end": 6.56
+    },
+    {
+      "word": "pide",
+      "start": 6.64,
+      "end": 6.88
+    },
+    {
+      "word": "aprobación",
+      "start": 6.92,
+      "end": 7.36
+    },
+    {
+      "word": "humana",
+      "start": 7.44,
+      "end": 7.76
+    },
+    {
+      "word": "como",
+      "start": 7.84,
+      "end": 8.08
+    },
+    {
+      "word": "buen",
+      "start": 8.16,
+      "end": 8.4
+    },
+    {
+      "word": "chico.",
+      "start": 8.48,
+      "end": 9.12
+    }
+  ]
+}

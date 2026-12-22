@@ -1,0 +1,76 @@
+{
+  "text": "El fusible eléctrico que corta bucles infinitos antes de que te frían la factura.",
+  "duration": 5.12,
+  "words": [
+    {
+      "word": "El",
+      "start": 0.137,
+      "end": 0.16
+    },
+    {
+      "word": "fusible",
+      "start": 0.24,
+      "end": 0.72
+    },
+    {
+      "word": "eléctrico",
+      "start": 0.8,
+      "end": 1.28
+    },
+    {
+      "word": "que",
+      "start": 1.32,
+      "end": 1.36
+    },
+    {
+      "word": "corta",
+      "start": 1.44,
+      "end": 1.76
+    },
+    {
+      "word": "bucles",
+      "start": 1.84,
+      "end": 2.16
+    },
+    {
+      "word": "infinitos",
+      "start": 2.24,
+      "end": 2.88
+    },
+    {
+      "word": "antes",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "word": "de",
+      "start": 3.4,
+      "end": 3.44
+    },
+    {
+      "word": "que",
+      "start": 3.52,
+      "end": 3.6
+    },
+    {
+      "word": "te",
+      "start": 3.64,
+      "end": 3.68
+    },
+    {
+      "word": "frían",
+      "start": 3.84,
+      "end": 4.16
+    },
+    {
+      "word": "la",
+      "start": 4.2,
+      "end": 4.24
+    },
+    {
+      "word": "factura.",
+      "start": 4.32,
+      "end": 5.12
+    }
+  ]
+}

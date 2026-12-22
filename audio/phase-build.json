@@ -1,0 +1,126 @@
+{
+  "text": "En construcción preparas el molde para no repetir trabajo mañana. Versionas instrucciones, conectas herramientas abiertas y montas pruebas automáticas antes de acercarte a producción.",
+  "duration": 10.64,
+  "words": [
+    {
+      "word": "En",
+      "start": 0.208,
+      "end": 0.24
+    },
+    {
+      "word": "construcción",
+      "start": 0.32,
+      "end": 0.88
+    },
+    {
+      "word": "preparas",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "word": "el",
+      "start": 1.36,
+      "end": 1.44
+    },
+    {
+      "word": "molde",
+      "start": 1.56,
+      "end": 1.84
+    },
+    {
+      "word": "para",
+      "start": 1.96,
+      "end": 2.08
+    },
+    {
+      "word": "no",
+      "start": 2.16,
+      "end": 2.24
+    },
+    {
+      "word": "repetir",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "word": "trabajo",
+      "start": 2.72,
+      "end": 3.04
+    },
+    {
+      "word": "mañana.",
+      "start": 3.12,
+      "end": 3.76
+    },
+    {
+      "word": "Versionas",
+      "start": 4.267,
+      "end": 4.4
+    },
+    {
+      "word": "instrucciones,",
+      "start": 4.48,
+      "end": 5.44
+    },
+    {
+      "word": "conectas",
+      "start": 5.52,
+      "end": 5.92
+    },
+    {
+      "word": "herramientas",
+      "start": 5.96,
+      "end": 6.48
+    },
+    {
+      "word": "abiertas",
+      "start": 6.56,
+      "end": 7.12
+    },
+    {
+      "word": "y",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "word": "montas",
+      "start": 7.4,
+      "end": 7.68
+    },
+    {
+      "word": "pruebas",
+      "start": 7.72,
+      "end": 8.0
+    },
+    {
+      "word": "automáticas",
+      "start": 8.16,
+      "end": 8.72
+    },
+    {
+      "word": "antes",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "word": "de",
+      "start": 9.24,
+      "end": 9.28
+    },
+    {
+      "word": "acercarte",
+      "start": 9.32,
+      "end": 9.76
+    },
+    {
+      "word": "a",
+      "start": 9.8,
+      "end": 9.84
+    },
+    {
+      "word": "producción.",
+      "start": 9.96,
+      "end": 10.64
+    }
+  ]
+}

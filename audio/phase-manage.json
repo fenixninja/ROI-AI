@@ -1,0 +1,146 @@
+{
+  "text": "Sin cuidado diario, un agente se degrada en silencio o te prepara una sorpresa en la factura. Aquí vigilas tiempos, precisión, permisos y gasto en un solo panel.",
+  "duration": 10.88,
+  "words": [
+    {
+      "word": "Sin",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "word": "cuidado",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "word": "diario,",
+      "start": 0.72,
+      "end": 1.52
+    },
+    {
+      "word": "un",
+      "start": 1.6,
+      "end": 1.68
+    },
+    {
+      "word": "agente",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "word": "se",
+      "start": 2.16,
+      "end": 2.24
+    },
+    {
+      "word": "degrada",
+      "start": 2.32,
+      "end": 2.64
+    },
+    {
+      "word": "en",
+      "start": 2.68,
+      "end": 2.72
+    },
+    {
+      "word": "silencio",
+      "start": 2.8,
+      "end": 3.36
+    },
+    {
+      "word": "o",
+      "start": 3.76,
+      "end": 3.84
+    },
+    {
+      "word": "te",
+      "start": 3.92,
+      "end": 4.0
+    },
+    {
+      "word": "prepara",
+      "start": 4.08,
+      "end": 4.4
+    },
+    {
+      "word": "una",
+      "start": 4.48,
+      "end": 4.56
+    },
+    {
+      "word": "sorpresa",
+      "start": 4.64,
+      "end": 5.12
+    },
+    {
+      "word": "en",
+      "start": 5.16,
+      "end": 5.2
+    },
+    {
+      "word": "la",
+      "start": 5.24,
+      "end": 5.28
+    },
+    {
+      "word": "factura.",
+      "start": 5.36,
+      "end": 6.08
+    },
+    {
+      "word": "Aquí",
+      "start": 6.52,
+      "end": 6.64
+    },
+    {
+      "word": "vigilas",
+      "start": 6.72,
+      "end": 7.04
+    },
+    {
+      "word": "tiempos,",
+      "start": 7.12,
+      "end": 7.68
+    },
+    {
+      "word": "precisión,",
+      "start": 7.8,
+      "end": 8.48
+    },
+    {
+      "word": "permisos",
+      "start": 8.6,
+      "end": 9.04
+    },
+    {
+      "word": "y",
+      "start": 9.2,
+      "end": 9.24
+    },
+    {
+      "word": "gasto",
+      "start": 9.28,
+      "end": 9.6
+    },
+    {
+      "word": "en",
+      "start": 9.68,
+      "end": 9.76
+    },
+    {
+      "word": "un",
+      "start": 9.84,
+      "end": 9.92
+    },
+    {
+      "word": "solo",
+      "start": 10.0,
+      "end": 10.16
+    },
+    {
+      "word": "panel.",
+      "start": 10.24,
+      "end": 10.88
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "text": "En Europa, un agente brillante que no se puede auditar se queda mirando producción desde la ventana. Imagina un reembolso de dos mil cuatrocientos euros guardando datos bancarios en texto plano... o soltando dinero sin pedir permiso humano. Aquí inspeccionas un registro inalterable firmado, ajustas tus pausas humanas y mides tu madurez en seis pilares. Y para el detalle legal, tienes nuestra suite en europa punto fénix punto ninja.",
+  "duration": 27.36,
+  "words": [
+    {
+      "word": "En",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "Europa,",
+      "start": 0.24,
+      "end": 1.04
+    },
+    {
+      "word": "un",
+      "start": 1.12,
+      "end": 1.2
+    },
+    {
+      "word": "agente",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "word": "brillante",
+      "start": 1.68,
+      "end": 2.24
+    },
+    {
+      "word": "que",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "word": "no",
+      "start": 2.44,
+      "end": 2.48
+    },
+    {
+      "word": "se",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "word": "puede",
+      "start": 2.72,
+      "end": 2.88
+    },
+    {
+      "word": "auditar",
+      "start": 2.96,
+      "end": 3.36
+    },
+    {
+      "word": "se",
+      "start": 3.52,
+      "end": 3.6
+    },
+    {
+      "word": "queda",
+      "start": 3.68,
+      "end": 3.84
+    },
+    {
+      "word": "mirando",
+      "start": 3.92,
+      "end": 4.24
+    },
+    {
+      "word": "producción",
+      "start": 4.32,
+      "end": 4.88
+    },
+    {
+      "word": "desde",
+      "start": 4.96,
+      "end": 5.08
+    },
+    {
+      "word": "la",
+      "start": 5.12,
+      "end": 5.16
+    },
+    {
+      "word": "ventana.",
+      "start": 5.2,
+      "end": 5.96
+    },
+    {
+      "word": "Imagina",
+      "start": 6.44,
+      "end": 6.8
+    },
+    {
+      "word": "un",
+      "start": 6.84,
+      "end": 6.88
+    },
+    {
+      "word": "reembolso",
+      "start": 6.96,
+      "end": 7.44
+    },
+    {
+      "word": "de",
+      "start": 7.52,
+      "end": 7.6
+    },
+    {
+      "word": "dos",
+      "start": 7.68,
+      "end": 7.76
+    },
+    {
+      "word": "mil",
+      "start": 7.92,
+      "end": 8.0
+    },
+    {
+      "word": "cuatrocientos",
+      "start": 8.08,
+      "end": 8.72
+    },
+    {
+      "word": "euros",
+      "start": 8.8,
+      "end": 9.12
+    },
+    {
+      "word": "guardando",
+      "start": 9.2,
+      "end": 9.6
+    },
+    {
+      "word": "datos",
+      "start": 9.68,
+      "end": 9.92
+    },
+    {
+      "word": "bancarios",
+      "start": 10.0,
+      "end": 10.48
+    },
+    {
+      "word": "en",
+      "start": 10.56,
+      "end": 10.64
+    },
+    {
+      "word": "texto",
+      "start": 10.72,
+      "end": 10.96
+    },
+    {
+      "word": "plano...",
+      "start": 11.04,
+      "end": 11.92
+    },
+    {
+      "word": "o",
+      "start": 11.96,
+      "end": 12.0
+    },
+    {
+      "word": "soltando",
+      "start": 12.04,
+      "end": 12.4
+    },
+    {
+      "word": "dinero",
+      "start": 12.48,
+      "end": 12.8
+    },
+    {
+      "word": "sin",
+      "start": 12.88,
+      "end": 13.04
+    },
+    {
+      "word": "pedir",
+      "start": 13.12,
+      "end": 13.28
+    },
+    {
+      "word": "permiso",
+      "start": 13.36,
+      "end": 13.68
+    },
+    {
+      "word": "humano.",
+      "start": 13.76,
+      "end": 14.16
+    },
+    {
+      "word": "Aquí",
+      "start": 14.72,
+      "end": 14.92
+    },
+    {
+      "word": "inspeccionas",
+      "start": 14.96,
+      "end": 15.6
+    },
+    {
+      "word": "un",
+      "start": 15.64,
+      "end": 15.68
+    },
+    {
+      "word": "registro",
+      "start": 15.92,
+      "end": 16.16
+    },
+    {
+      "word": "inalterable",
+      "start": 16.32,
+      "end": 16.88
+    },
+    {
+      "word": "firmado,",
+      "start": 16.96,
+      "end": 17.76
+    },
+    {
+      "word": "ajustas",
+      "start": 17.84,
+      "end": 18.24
+    },
+    {
+      "word": "tus",
+      "start": 18.32,
+      "end": 18.4
+    },
+    {
+      "word": "pausas",
+      "start": 18.48,
+      "end": 18.8
+    },
+    {
+      "word": "humanas",
+      "start": 18.88,
+      "end": 19.28
+    },
+    {
+      "word": "y",
+      "start": 19.44,
+      "end": 19.52
+    },
+    {
+      "word": "mides",
+      "start": 19.6,
+      "end": 19.84
+    },
+    {
+      "word": "tu",
+      "start": 19.92,
+      "end": 20.0
+    },
+    {
+      "word": "madurez",
+      "start": 20.08,
+      "end": 20.48
+    },
+    {
+      "word": "en",
+      "start": 20.56,
+      "end": 20.72
+    },
+    {
+      "word": "seis",
+      "start": 20.8,
+      "end": 20.96
+    },
+    {
+      "word": "pilares.",
+      "start": 21.04,
+      "end": 21.6
+    },
+    {
+      "word": "Y",
+      "start": 22.16,
+      "end": 22.24
+    },
+    {
+      "word": "para",
+      "start": 22.4,
+      "end": 22.56
+    },
+    {
+      "word": "el",
+      "start": 22.6,
+      "end": 22.64
+    },
+    {
+      "word": "detalle",
+      "start": 22.84,
+      "end": 23.04
+    },
+    {
+      "word": "legal,",
+      "start": 23.24,
+      "end": 23.76
+    },
+    {
+      "word": "tienes",
+      "start": 23.84,
+      "end": 24.08
+    },
+    {
+      "word": "nuestra",
+      "start": 24.16,
+      "end": 24.48
+    },
+    {
+      "word": "suite",
+      "start": 24.56,
+      "end": 24.8
+    },
+    {
+      "word": "en",
+      "start": 24.88,
+      "end": 25.04
+    },
+    {
+      "word": "europa",
+      "start": 25.12,
+      "end": 25.44
+    },
+    {
+      "word": "punto",
+      "start": 25.6,
+      "end": 25.76
+    },
+    {
+      "word": "fénix",
+      "start": 25.92,
+      "end": 26.4
+    },
+    {
+      "word": "punto",
+      "start": 26.44,
+      "end": 26.64
+    },
+    {
+      "word": "ninja.",
+      "start": 26.72,
+      "end": 27.36
+    }
+  ]
+}

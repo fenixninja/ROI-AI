@@ -1,0 +1,116 @@
+{
+  "text": "El flujo espera tranquilamente al responsable de Tesorería. Al aprobar, queda guardado quién firmó, a qué hora y encadenado al paso anterior.",
+  "duration": 8.96,
+  "words": [
+    {
+      "word": "El",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "flujo",
+      "start": 0.24,
+      "end": 0.48
+    },
+    {
+      "word": "espera",
+      "start": 0.64,
+      "end": 0.88
+    },
+    {
+      "word": "tranquilamente",
+      "start": 0.96,
+      "end": 1.84
+    },
+    {
+      "word": "al",
+      "start": 1.88,
+      "end": 1.92
+    },
+    {
+      "word": "responsable",
+      "start": 2.0,
+      "end": 2.56
+    },
+    {
+      "word": "de",
+      "start": 2.6,
+      "end": 2.64
+    },
+    {
+      "word": "Tesorería.",
+      "start": 2.72,
+      "end": 3.6
+    },
+    {
+      "word": "Al",
+      "start": 3.973,
+      "end": 4.0
+    },
+    {
+      "word": "aprobar,",
+      "start": 4.12,
+      "end": 4.6
+    },
+    {
+      "word": "queda",
+      "start": 4.72,
+      "end": 4.88
+    },
+    {
+      "word": "guardado",
+      "start": 4.96,
+      "end": 5.44
+    },
+    {
+      "word": "quién",
+      "start": 5.52,
+      "end": 5.68
+    },
+    {
+      "word": "firmó,",
+      "start": 5.76,
+      "end": 6.347
+    },
+    {
+      "word": "a",
+      "start": 6.373,
+      "end": 6.4
+    },
+    {
+      "word": "qué",
+      "start": 6.48,
+      "end": 6.64
+    },
+    {
+      "word": "hora",
+      "start": 6.72,
+      "end": 7.04
+    },
+    {
+      "word": "y",
+      "start": 7.12,
+      "end": 7.16
+    },
+    {
+      "word": "encadenado",
+      "start": 7.2,
+      "end": 7.84
+    },
+    {
+      "word": "al",
+      "start": 7.92,
+      "end": 8.0
+    },
+    {
+      "word": "paso",
+      "start": 8.04,
+      "end": 8.16
+    },
+    {
+      "word": "anterior.",
+      "start": 8.24,
+      "end": 8.96
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "text": "La suma real completa: desarrollo, consumo, servidores, pruebas y mantenimiento durante toda la vida del flujo.",
+  "duration": 8.0,
+  "words": [
+    {
+      "word": "La",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "suma",
+      "start": 0.24,
+      "end": 0.48
+    },
+    {
+      "word": "real",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "word": "completa:",
+      "start": 0.88,
+      "end": 1.84
+    },
+    {
+      "word": "desarrollo,",
+      "start": 1.96,
+      "end": 2.72
+    },
+    {
+      "word": "consumo,",
+      "start": 3.0,
+      "end": 3.52
+    },
+    {
+      "word": "servidores,",
+      "start": 3.64,
+      "end": 4.4
+    },
+    {
+      "word": "pruebas",
+      "start": 4.44,
+      "end": 4.88
+    },
+    {
+      "word": "y",
+      "start": 4.96,
+      "end": 5.0
+    },
+    {
+      "word": "mantenimiento",
+      "start": 5.04,
+      "end": 5.84
+    },
+    {
+      "word": "durante",
+      "start": 5.92,
+      "end": 6.32
+    },
+    {
+      "word": "toda",
+      "start": 6.48,
+      "end": 6.72
+    },
+    {
+      "word": "la",
+      "start": 6.8,
+      "end": 6.88
+    },
+    {
+      "word": "vida",
+      "start": 7.0,
+      "end": 7.12
+    },
+    {
+      "word": "del",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "word": "flujo.",
+      "start": 7.36,
+      "end": 8.0
+    }
+  ]
+}

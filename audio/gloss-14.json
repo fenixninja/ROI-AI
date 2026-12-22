@@ -1,0 +1,76 @@
+{
+  "text": "Pausa automática en acciones delicadas para que una persona real diga sí o no.",
+  "duration": 5.28,
+  "words": [
+    {
+      "word": "Pausa",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "automática",
+      "start": 0.56,
+      "end": 1.04
+    },
+    {
+      "word": "en",
+      "start": 1.08,
+      "end": 1.12
+    },
+    {
+      "word": "acciones",
+      "start": 1.2,
+      "end": 1.6
+    },
+    {
+      "word": "delicadas",
+      "start": 1.68,
+      "end": 2.24
+    },
+    {
+      "word": "para",
+      "start": 2.32,
+      "end": 2.48
+    },
+    {
+      "word": "que",
+      "start": 2.56,
+      "end": 2.64
+    },
+    {
+      "word": "una",
+      "start": 2.72,
+      "end": 2.88
+    },
+    {
+      "word": "persona",
+      "start": 3.08,
+      "end": 3.28
+    },
+    {
+      "word": "real",
+      "start": 3.36,
+      "end": 3.68
+    },
+    {
+      "word": "diga",
+      "start": 3.76,
+      "end": 4.0
+    },
+    {
+      "word": "sí",
+      "start": 4.24,
+      "end": 4.64
+    },
+    {
+      "word": "o",
+      "start": 4.68,
+      "end": 4.72
+    },
+    {
+      "word": "no.",
+      "start": 4.8,
+      "end": 5.28
+    }
+  ]
+}

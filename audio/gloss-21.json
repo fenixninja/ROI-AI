@@ -1,0 +1,66 @@
+{
+  "text": "Cuando alguien sin permiso engaña al agente para usar sus credenciales globales.",
+  "duration": 4.96,
+  "words": [
+    {
+      "word": "Cuando",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "alguien",
+      "start": 0.52,
+      "end": 0.8
+    },
+    {
+      "word": "sin",
+      "start": 0.88,
+      "end": 1.04
+    },
+    {
+      "word": "permiso",
+      "start": 1.12,
+      "end": 1.52
+    },
+    {
+      "word": "engaña",
+      "start": 1.64,
+      "end": 2.0
+    },
+    {
+      "word": "al",
+      "start": 2.08,
+      "end": 2.16
+    },
+    {
+      "word": "agente",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "word": "para",
+      "start": 2.64,
+      "end": 2.8
+    },
+    {
+      "word": "usar",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "word": "sus",
+      "start": 3.24,
+      "end": 3.36
+    },
+    {
+      "word": "credenciales",
+      "start": 3.44,
+      "end": 4.0
+    },
+    {
+      "word": "globales.",
+      "start": 4.08,
+      "end": 4.96
+    }
+  ]
+}

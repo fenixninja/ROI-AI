@@ -1,0 +1,86 @@
+{
+  "text": "Tu colección de casos reales, raros y tramposos para validar cada cambio sin probar a ojo.",
+  "duration": 6.0,
+  "words": [
+    {
+      "word": "Tu",
+      "start": 0.137,
+      "end": 0.16
+    },
+    {
+      "word": "colección",
+      "start": 0.28,
+      "end": 0.64
+    },
+    {
+      "word": "de",
+      "start": 0.72,
+      "end": 0.8
+    },
+    {
+      "word": "casos",
+      "start": 0.92,
+      "end": 1.12
+    },
+    {
+      "word": "reales,",
+      "start": 1.2,
+      "end": 1.92
+    },
+    {
+      "word": "raros",
+      "start": 2.0,
+      "end": 2.32
+    },
+    {
+      "word": "y",
+      "start": 2.4,
+      "end": 2.48
+    },
+    {
+      "word": "tramposos",
+      "start": 2.6,
+      "end": 3.2
+    },
+    {
+      "word": "para",
+      "start": 3.32,
+      "end": 3.44
+    },
+    {
+      "word": "validar",
+      "start": 3.56,
+      "end": 3.92
+    },
+    {
+      "word": "cada",
+      "start": 4.027,
+      "end": 4.24
+    },
+    {
+      "word": "cambio",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "word": "sin",
+      "start": 4.84,
+      "end": 4.96
+    },
+    {
+      "word": "probar",
+      "start": 5.04,
+      "end": 5.28
+    },
+    {
+      "word": "a",
+      "start": 5.36,
+      "end": 5.44
+    },
+    {
+      "word": "ojo.",
+      "start": 5.52,
+      "end": 6.0
+    }
+  ]
+}

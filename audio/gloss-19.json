@@ -1,0 +1,76 @@
+{
+  "text": "Recordar tus instrucciones fijas en memoria para no pagarlas repetidas mil veces al día.",
+  "duration": 5.68,
+  "words": [
+    {
+      "word": "Recordar",
+      "start": 0.16,
+      "end": 0.56
+    },
+    {
+      "word": "tus",
+      "start": 0.64,
+      "end": 0.8
+    },
+    {
+      "word": "instrucciones",
+      "start": 0.92,
+      "end": 1.44
+    },
+    {
+      "word": "fijas",
+      "start": 1.52,
+      "end": 1.92
+    },
+    {
+      "word": "en",
+      "start": 2.0,
+      "end": 2.08
+    },
+    {
+      "word": "memoria",
+      "start": 2.2,
+      "end": 2.56
+    },
+    {
+      "word": "para",
+      "start": 2.64,
+      "end": 2.8
+    },
+    {
+      "word": "no",
+      "start": 2.88,
+      "end": 3.04
+    },
+    {
+      "word": "pagarlas",
+      "start": 3.12,
+      "end": 3.52
+    },
+    {
+      "word": "repetidas",
+      "start": 3.6,
+      "end": 4.24
+    },
+    {
+      "word": "mil",
+      "start": 4.4,
+      "end": 4.56
+    },
+    {
+      "word": "veces",
+      "start": 4.64,
+      "end": 4.88
+    },
+    {
+      "word": "al",
+      "start": 4.96,
+      "end": 5.04
+    },
+    {
+      "word": "día.",
+      "start": 5.12,
+      "end": 5.68
+    }
+  ]
+}

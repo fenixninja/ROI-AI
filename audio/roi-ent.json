@@ -1,0 +1,141 @@
+{
+  "text": "Con veinticinco mil tareas al mes, el ahorro se dispara... pero un bucle tonto también quema miles. Aquí la caché y el enrutado te salvan el presupuesto.",
+  "duration": 10.24,
+  "words": [
+    {
+      "word": "Con",
+      "start": 0.08,
+      "end": 0.24
+    },
+    {
+      "word": "veinticinco",
+      "start": 0.32,
+      "end": 0.88
+    },
+    {
+      "word": "mil",
+      "start": 1.04,
+      "end": 1.12
+    },
+    {
+      "word": "tareas",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "word": "al",
+      "start": 1.68,
+      "end": 1.76
+    },
+    {
+      "word": "mes,",
+      "start": 1.88,
+      "end": 2.24
+    },
+    {
+      "word": "el",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "word": "ahorro",
+      "start": 2.48,
+      "end": 2.8
+    },
+    {
+      "word": "se",
+      "start": 2.88,
+      "end": 2.96
+    },
+    {
+      "word": "dispara...",
+      "start": 3.12,
+      "end": 4.08
+    },
+    {
+      "word": "pero",
+      "start": 4.16,
+      "end": 4.28
+    },
+    {
+      "word": "un",
+      "start": 4.32,
+      "end": 4.4
+    },
+    {
+      "word": "bucle",
+      "start": 4.48,
+      "end": 4.72
+    },
+    {
+      "word": "tonto",
+      "start": 4.8,
+      "end": 5.12
+    },
+    {
+      "word": "también",
+      "start": 5.2,
+      "end": 5.76
+    },
+    {
+      "word": "quema",
+      "start": 5.84,
+      "end": 6.08
+    },
+    {
+      "word": "miles.",
+      "start": 6.12,
+      "end": 6.76
+    },
+    {
+      "word": "Aquí",
+      "start": 7.16,
+      "end": 7.24
+    },
+    {
+      "word": "la",
+      "start": 7.28,
+      "end": 7.36
+    },
+    {
+      "word": "caché",
+      "start": 7.44,
+      "end": 7.76
+    },
+    {
+      "word": "y",
+      "start": 7.8,
+      "end": 7.84
+    },
+    {
+      "word": "el",
+      "start": 7.88,
+      "end": 7.92
+    },
+    {
+      "word": "enrutado",
+      "start": 8.0,
+      "end": 8.56
+    },
+    {
+      "word": "te",
+      "start": 8.64,
+      "end": 8.72
+    },
+    {
+      "word": "salvan",
+      "start": 8.88,
+      "end": 9.2
+    },
+    {
+      "word": "el",
+      "start": 9.24,
+      "end": 9.28
+    },
+    {
+      "word": "presupuesto.",
+      "start": 9.36,
+      "end": 10.24
+    }
+  ]
+}

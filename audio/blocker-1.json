@@ -1,0 +1,126 @@
+{
+  "text": "El impuesto de repetición es pagar cinco veces la misma rueda porque cada equipo reinventa el suyo. Una plantilla común lo corta de raíz.",
+  "duration": 8.96,
+  "words": [
+    {
+      "word": "El",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "impuesto",
+      "start": 0.24,
+      "end": 0.64
+    },
+    {
+      "word": "de",
+      "start": 0.68,
+      "end": 0.72
+    },
+    {
+      "word": "repetición",
+      "start": 0.8,
+      "end": 1.44
+    },
+    {
+      "word": "es",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "word": "pagar",
+      "start": 1.76,
+      "end": 2.08
+    },
+    {
+      "word": "cinco",
+      "start": 2.16,
+      "end": 2.48
+    },
+    {
+      "word": "veces",
+      "start": 2.56,
+      "end": 2.88
+    },
+    {
+      "word": "la",
+      "start": 2.96,
+      "end": 3.04
+    },
+    {
+      "word": "misma",
+      "start": 3.12,
+      "end": 3.28
+    },
+    {
+      "word": "rueda",
+      "start": 3.36,
+      "end": 3.68
+    },
+    {
+      "word": "porque",
+      "start": 3.84,
+      "end": 4.24
+    },
+    {
+      "word": "cada",
+      "start": 4.32,
+      "end": 4.48
+    },
+    {
+      "word": "equipo",
+      "start": 4.6,
+      "end": 4.88
+    },
+    {
+      "word": "reinventa",
+      "start": 4.96,
+      "end": 5.44
+    },
+    {
+      "word": "el",
+      "start": 5.52,
+      "end": 5.6
+    },
+    {
+      "word": "suyo.",
+      "start": 5.707,
+      "end": 6.12
+    },
+    {
+      "word": "Una",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "word": "plantilla",
+      "start": 6.56,
+      "end": 6.96
+    },
+    {
+      "word": "común",
+      "start": 7.04,
+      "end": 7.52
+    },
+    {
+      "word": "lo",
+      "start": 7.6,
+      "end": 7.76
+    },
+    {
+      "word": "corta",
+      "start": 7.84,
+      "end": 8.16
+    },
+    {
+      "word": "de",
+      "start": 8.2,
+      "end": 8.24
+    },
+    {
+      "word": "raíz.",
+      "start": 8.32,
+      "end": 8.96
+    }
+  ]
+}

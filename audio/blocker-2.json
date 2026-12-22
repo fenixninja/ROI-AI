@@ -1,0 +1,126 @@
+{
+  "text": "En la demo con tres ejemplos todo brilla... en producción llegan mensajes torcidos y ambiguos. Sin frenos ni pruebas automáticas, acabas corrigiendo a mano.",
+  "duration": 10.72,
+  "words": [
+    {
+      "word": "En",
+      "start": 0.137,
+      "end": 0.16
+    },
+    {
+      "word": "la",
+      "start": 0.24,
+      "end": 0.32
+    },
+    {
+      "word": "demo",
+      "start": 0.44,
+      "end": 0.56
+    },
+    {
+      "word": "con",
+      "start": 0.68,
+      "end": 0.8
+    },
+    {
+      "word": "tres",
+      "start": 0.88,
+      "end": 1.04
+    },
+    {
+      "word": "ejemplos",
+      "start": 1.12,
+      "end": 1.68
+    },
+    {
+      "word": "todo",
+      "start": 1.84,
+      "end": 2.08
+    },
+    {
+      "word": "brilla...",
+      "start": 2.16,
+      "end": 3.12
+    },
+    {
+      "word": "en",
+      "start": 3.2,
+      "end": 3.28
+    },
+    {
+      "word": "producción",
+      "start": 3.36,
+      "end": 3.92
+    },
+    {
+      "word": "llegan",
+      "start": 4.16,
+      "end": 4.48
+    },
+    {
+      "word": "mensajes",
+      "start": 4.6,
+      "end": 5.04
+    },
+    {
+      "word": "torcidos",
+      "start": 5.12,
+      "end": 5.76
+    },
+    {
+      "word": "y",
+      "start": 5.8,
+      "end": 5.84
+    },
+    {
+      "word": "ambiguos.",
+      "start": 5.96,
+      "end": 6.72
+    },
+    {
+      "word": "Sin",
+      "start": 7.16,
+      "end": 7.2
+    },
+    {
+      "word": "frenos",
+      "start": 7.28,
+      "end": 7.6
+    },
+    {
+      "word": "ni",
+      "start": 7.68,
+      "end": 7.76
+    },
+    {
+      "word": "pruebas",
+      "start": 7.84,
+      "end": 8.08
+    },
+    {
+      "word": "automáticas,",
+      "start": 8.16,
+      "end": 9.04
+    },
+    {
+      "word": "acabas",
+      "start": 9.16,
+      "end": 9.52
+    },
+    {
+      "word": "corrigiendo",
+      "start": 9.6,
+      "end": 10.08
+    },
+    {
+      "word": "a",
+      "start": 10.12,
+      "end": 10.16
+    },
+    {
+      "word": "mano.",
+      "start": 10.28,
+      "end": 10.72
+    }
+  ]
+}

@@ -1,0 +1,416 @@
+{
+  "text": "Ojo al dato: un agente con varios pasos y reintentos puede multiplicar por diez o por veinte tu factura frente a un chat normal. En este simulador a tres años ves el coste real por tarea antes de soltar un euro y compruebas cuánto ahorras enrutando modelos y guardando instrucciones en caché. No lances diez agentes a la vez: valida uno en cinco días y compara el tiempo del primero con el segundo. Ahí se ve si tu inversión funciona de verdad.",
+  "duration": 26.96,
+  "words": [
+    {
+      "word": "Ojo",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "al",
+      "start": 0.44,
+      "end": 0.48
+    },
+    {
+      "word": "dato:",
+      "start": 0.56,
+      "end": 1.36
+    },
+    {
+      "word": "un",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "word": "agente",
+      "start": 1.6,
+      "end": 1.92
+    },
+    {
+      "word": "con",
+      "start": 2.0,
+      "end": 2.16
+    },
+    {
+      "word": "varios",
+      "start": 2.24,
+      "end": 2.56
+    },
+    {
+      "word": "pasos",
+      "start": 2.64,
+      "end": 2.88
+    },
+    {
+      "word": "y",
+      "start": 2.96,
+      "end": 3.0
+    },
+    {
+      "word": "reintentos",
+      "start": 3.04,
+      "end": 3.68
+    },
+    {
+      "word": "puede",
+      "start": 4.0,
+      "end": 4.16
+    },
+    {
+      "word": "multiplicar",
+      "start": 4.24,
+      "end": 4.72
+    },
+    {
+      "word": "por",
+      "start": 4.88,
+      "end": 5.04
+    },
+    {
+      "word": "diez",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "word": "o",
+      "start": 5.6,
+      "end": 5.68
+    },
+    {
+      "word": "por",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "word": "veinte",
+      "start": 6.0,
+      "end": 6.32
+    },
+    {
+      "word": "tu",
+      "start": 6.4,
+      "end": 6.48
+    },
+    {
+      "word": "factura",
+      "start": 6.56,
+      "end": 6.96
+    },
+    {
+      "word": "frente",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "word": "a",
+      "start": 7.387,
+      "end": 7.413
+    },
+    {
+      "word": "un",
+      "start": 7.44,
+      "end": 7.52
+    },
+    {
+      "word": "chat",
+      "start": 7.64,
+      "end": 7.76
+    },
+    {
+      "word": "normal.",
+      "start": 7.96,
+      "end": 8.24
+    },
+    {
+      "word": "En",
+      "start": 8.773,
+      "end": 8.8
+    },
+    {
+      "word": "este",
+      "start": 8.88,
+      "end": 8.96
+    },
+    {
+      "word": "simulador",
+      "start": 9.04,
+      "end": 9.52
+    },
+    {
+      "word": "a",
+      "start": 9.56,
+      "end": 9.6
+    },
+    {
+      "word": "tres",
+      "start": 9.68,
+      "end": 9.84
+    },
+    {
+      "word": "años",
+      "start": 9.92,
+      "end": 10.24
+    },
+    {
+      "word": "ves",
+      "start": 10.32,
+      "end": 10.48
+    },
+    {
+      "word": "el",
+      "start": 10.56,
+      "end": 10.64
+    },
+    {
+      "word": "coste",
+      "start": 10.76,
+      "end": 10.96
+    },
+    {
+      "word": "real",
+      "start": 11.04,
+      "end": 11.28
+    },
+    {
+      "word": "por",
+      "start": 11.36,
+      "end": 11.52
+    },
+    {
+      "word": "tarea",
+      "start": 11.56,
+      "end": 11.92
+    },
+    {
+      "word": "antes",
+      "start": 12.0,
+      "end": 12.32
+    },
+    {
+      "word": "de",
+      "start": 12.4,
+      "end": 12.44
+    },
+    {
+      "word": "soltar",
+      "start": 12.48,
+      "end": 12.8
+    },
+    {
+      "word": "un",
+      "start": 12.84,
+      "end": 12.88
+    },
+    {
+      "word": "euro",
+      "start": 12.96,
+      "end": 13.2
+    },
+    {
+      "word": "y",
+      "start": 13.52,
+      "end": 13.6
+    },
+    {
+      "word": "compruebas",
+      "start": 13.68,
+      "end": 14.16
+    },
+    {
+      "word": "cuánto",
+      "start": 14.24,
+      "end": 14.52
+    },
+    {
+      "word": "ahorras",
+      "start": 14.56,
+      "end": 14.88
+    },
+    {
+      "word": "enrutando",
+      "start": 14.96,
+      "end": 15.44
+    },
+    {
+      "word": "modelos",
+      "start": 15.6,
+      "end": 15.92
+    },
+    {
+      "word": "y",
+      "start": 16.0,
+      "end": 16.04
+    },
+    {
+      "word": "guardando",
+      "start": 16.08,
+      "end": 16.48
+    },
+    {
+      "word": "instrucciones",
+      "start": 16.6,
+      "end": 17.04
+    },
+    {
+      "word": "en",
+      "start": 17.12,
+      "end": 17.2
+    },
+    {
+      "word": "caché.",
+      "start": 17.24,
+      "end": 17.6
+    },
+    {
+      "word": "No",
+      "start": 18.08,
+      "end": 18.16
+    },
+    {
+      "word": "lances",
+      "start": 18.2,
+      "end": 18.56
+    },
+    {
+      "word": "diez",
+      "start": 18.64,
+      "end": 18.76
+    },
+    {
+      "word": "agentes",
+      "start": 18.8,
+      "end": 19.2
+    },
+    {
+      "word": "a",
+      "start": 19.24,
+      "end": 19.28
+    },
+    {
+      "word": "la",
+      "start": 19.32,
+      "end": 19.36
+    },
+    {
+      "word": "vez:",
+      "start": 19.44,
+      "end": 20.0
+    },
+    {
+      "word": "valida",
+      "start": 20.08,
+      "end": 20.4
+    },
+    {
+      "word": "uno",
+      "start": 20.48,
+      "end": 20.64
+    },
+    {
+      "word": "en",
+      "start": 20.72,
+      "end": 20.8
+    },
+    {
+      "word": "cinco",
+      "start": 20.88,
+      "end": 21.12
+    },
+    {
+      "word": "días",
+      "start": 21.2,
+      "end": 21.52
+    },
+    {
+      "word": "y",
+      "start": 21.6,
+      "end": 21.68
+    },
+    {
+      "word": "compara",
+      "start": 21.8,
+      "end": 22.08
+    },
+    {
+      "word": "el",
+      "start": 22.12,
+      "end": 22.16
+    },
+    {
+      "word": "tiempo",
+      "start": 22.24,
+      "end": 22.48
+    },
+    {
+      "word": "del",
+      "start": 22.56,
+      "end": 22.64
+    },
+    {
+      "word": "primero",
+      "start": 22.72,
+      "end": 23.04
+    },
+    {
+      "word": "con",
+      "start": 23.12,
+      "end": 23.28
+    },
+    {
+      "word": "el",
+      "start": 23.32,
+      "end": 23.36
+    },
+    {
+      "word": "segundo.",
+      "start": 23.44,
+      "end": 23.92
+    },
+    {
+      "word": "Ahí",
+      "start": 24.4,
+      "end": 24.6
+    },
+    {
+      "word": "se",
+      "start": 24.64,
+      "end": 24.8
+    },
+    {
+      "word": "ve",
+      "start": 24.88,
+      "end": 24.96
+    },
+    {
+      "word": "si",
+      "start": 25.04,
+      "end": 25.12
+    },
+    {
+      "word": "tu",
+      "start": 25.16,
+      "end": 25.2
+    },
+    {
+      "word": "inversión",
+      "start": 25.28,
+      "end": 25.68
+    },
+    {
+      "word": "funciona",
+      "start": 25.76,
+      "end": 26.16
+    },
+    {
+      "word": "de",
+      "start": 26.24,
+      "end": 26.32
+    },
+    {
+      "word": "verdad.",
+      "start": 26.4,
+      "end": 26.96
+    }
+  ]
+}

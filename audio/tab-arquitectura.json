@@ -1,0 +1,381 @@
+{
+  "text": "Elegir mal la arquitectura de un agente es la forma más rápida de comerte tu margen antes de empezar. Aquí decides con cabeza fría: primero si de verdad necesitas un agente o te sobra un flujo clásico muchísimo más barato; y segundo qué entorno encaja con tu volumen. Porque casarte con un solo proveedor es muy romántico... hasta que te suben los precios. Apóyate en estándares abiertos para quedarte con las llaves de tu casa.",
+  "duration": 26.0,
+  "words": [
+    {
+      "word": "Elegir",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "mal",
+      "start": 0.56,
+      "end": 0.72
+    },
+    {
+      "word": "la",
+      "start": 0.8,
+      "end": 0.84
+    },
+    {
+      "word": "arquitectura",
+      "start": 0.88,
+      "end": 1.44
+    },
+    {
+      "word": "de",
+      "start": 1.48,
+      "end": 1.52
+    },
+    {
+      "word": "un",
+      "start": 1.56,
+      "end": 1.6
+    },
+    {
+      "word": "agente",
+      "start": 1.68,
+      "end": 2.24
+    },
+    {
+      "word": "es",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "word": "la",
+      "start": 2.48,
+      "end": 2.64
+    },
+    {
+      "word": "forma",
+      "start": 2.88,
+      "end": 3.12
+    },
+    {
+      "word": "más",
+      "start": 3.16,
+      "end": 3.36
+    },
+    {
+      "word": "rápida",
+      "start": 3.44,
+      "end": 3.84
+    },
+    {
+      "word": "de",
+      "start": 3.92,
+      "end": 4.0
+    },
+    {
+      "word": "comerte",
+      "start": 4.08,
+      "end": 4.4
+    },
+    {
+      "word": "tu",
+      "start": 4.48,
+      "end": 4.56
+    },
+    {
+      "word": "margen",
+      "start": 4.64,
+      "end": 4.88
+    },
+    {
+      "word": "antes",
+      "start": 4.96,
+      "end": 5.2
+    },
+    {
+      "word": "de",
+      "start": 5.24,
+      "end": 5.28
+    },
+    {
+      "word": "empezar.",
+      "start": 5.32,
+      "end": 5.96
+    },
+    {
+      "word": "Aquí",
+      "start": 6.373,
+      "end": 6.48
+    },
+    {
+      "word": "decides",
+      "start": 6.6,
+      "end": 6.96
+    },
+    {
+      "word": "con",
+      "start": 7.04,
+      "end": 7.12
+    },
+    {
+      "word": "cabeza",
+      "start": 7.16,
+      "end": 7.44
+    },
+    {
+      "word": "fría:",
+      "start": 7.52,
+      "end": 8.24
+    },
+    {
+      "word": "primero",
+      "start": 8.36,
+      "end": 8.64
+    },
+    {
+      "word": "si",
+      "start": 8.72,
+      "end": 8.8
+    },
+    {
+      "word": "de",
+      "start": 8.88,
+      "end": 8.96
+    },
+    {
+      "word": "verdad",
+      "start": 9.08,
+      "end": 9.36
+    },
+    {
+      "word": "necesitas",
+      "start": 9.4,
+      "end": 9.92
+    },
+    {
+      "word": "un",
+      "start": 9.96,
+      "end": 10.0
+    },
+    {
+      "word": "agente",
+      "start": 10.08,
+      "end": 10.56
+    },
+    {
+      "word": "o",
+      "start": 10.6,
+      "end": 10.64
+    },
+    {
+      "word": "te",
+      "start": 10.72,
+      "end": 10.8
+    },
+    {
+      "word": "sobra",
+      "start": 10.84,
+      "end": 11.04
+    },
+    {
+      "word": "un",
+      "start": 11.12,
+      "end": 11.2
+    },
+    {
+      "word": "flujo",
+      "start": 11.28,
+      "end": 11.44
+    },
+    {
+      "word": "clásico",
+      "start": 11.52,
+      "end": 12.0
+    },
+    {
+      "word": "muchísimo",
+      "start": 12.16,
+      "end": 12.64
+    },
+    {
+      "word": "más",
+      "start": 12.68,
+      "end": 12.8
+    },
+    {
+      "word": "barato;",
+      "start": 12.88,
+      "end": 13.68
+    },
+    {
+      "word": "y",
+      "start": 13.72,
+      "end": 13.76
+    },
+    {
+      "word": "segundo",
+      "start": 13.84,
+      "end": 14.24
+    },
+    {
+      "word": "qué",
+      "start": 14.48,
+      "end": 14.64
+    },
+    {
+      "word": "entorno",
+      "start": 14.76,
+      "end": 15.12
+    },
+    {
+      "word": "encaja",
+      "start": 15.2,
+      "end": 15.52
+    },
+    {
+      "word": "con",
+      "start": 15.6,
+      "end": 15.68
+    },
+    {
+      "word": "tu",
+      "start": 15.72,
+      "end": 15.76
+    },
+    {
+      "word": "volumen.",
+      "start": 15.8,
+      "end": 16.64
+    },
+    {
+      "word": "Porque",
+      "start": 16.777,
+      "end": 16.96
+    },
+    {
+      "word": "casarte",
+      "start": 17.12,
+      "end": 17.52
+    },
+    {
+      "word": "con",
+      "start": 17.6,
+      "end": 17.68
+    },
+    {
+      "word": "un",
+      "start": 17.76,
+      "end": 17.84
+    },
+    {
+      "word": "solo",
+      "start": 17.893,
+      "end": 18.0
+    },
+    {
+      "word": "proveedor",
+      "start": 18.08,
+      "end": 18.56
+    },
+    {
+      "word": "es",
+      "start": 18.68,
+      "end": 18.8
+    },
+    {
+      "word": "muy",
+      "start": 18.88,
+      "end": 19.04
+    },
+    {
+      "word": "romántico...",
+      "start": 19.16,
+      "end": 20.16
+    },
+    {
+      "word": "hasta",
+      "start": 20.2,
+      "end": 20.48
+    },
+    {
+      "word": "que",
+      "start": 20.52,
+      "end": 20.56
+    },
+    {
+      "word": "te",
+      "start": 20.64,
+      "end": 20.72
+    },
+    {
+      "word": "suben",
+      "start": 20.8,
+      "end": 21.04
+    },
+    {
+      "word": "los",
+      "start": 21.12,
+      "end": 21.2
+    },
+    {
+      "word": "precios.",
+      "start": 21.32,
+      "end": 22.16
+    },
+    {
+      "word": "Apóyate",
+      "start": 22.366,
+      "end": 22.64
+    },
+    {
+      "word": "en",
+      "start": 22.72,
+      "end": 22.8
+    },
+    {
+      "word": "estándares",
+      "start": 22.92,
+      "end": 23.36
+    },
+    {
+      "word": "abiertos",
+      "start": 23.44,
+      "end": 23.92
+    },
+    {
+      "word": "para",
+      "start": 24.0,
+      "end": 24.16
+    },
+    {
+      "word": "quedarte",
+      "start": 24.24,
+      "end": 24.64
+    },
+    {
+      "word": "con",
+      "start": 24.68,
+      "end": 24.72
+    },
+    {
+      "word": "las",
+      "start": 24.8,
+      "end": 24.96
+    },
+    {
+      "word": "llaves",
+      "start": 25.0,
+      "end": 25.2
+    },
+    {
+      "word": "de",
+      "start": 25.24,
+      "end": 25.28
+    },
+    {
+      "word": "tu",
+      "start": 25.36,
+      "end": 25.44
+    },
+    {
+      "word": "casa.",
+      "start": 25.48,
+      "end": 26.0
+    }
+  ]
+}

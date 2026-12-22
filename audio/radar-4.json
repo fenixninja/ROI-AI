@@ -1,0 +1,121 @@
+{
+  "text": "Cambiar instrucciones sin pruebas automáticas es saltar sin paracaídas. Monta una batería fija de casos reales y ataques que corra en cada cambio.",
+  "duration": 8.88,
+  "words": [
+    {
+      "word": "Cambiar",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "instrucciones",
+      "start": 0.52,
+      "end": 1.04
+    },
+    {
+      "word": "sin",
+      "start": 1.12,
+      "end": 1.2
+    },
+    {
+      "word": "pruebas",
+      "start": 1.28,
+      "end": 1.6
+    },
+    {
+      "word": "automáticas",
+      "start": 1.76,
+      "end": 2.4
+    },
+    {
+      "word": "es",
+      "start": 2.48,
+      "end": 2.64
+    },
+    {
+      "word": "saltar",
+      "start": 2.8,
+      "end": 3.12
+    },
+    {
+      "word": "sin",
+      "start": 3.2,
+      "end": 3.28
+    },
+    {
+      "word": "paracaídas.",
+      "start": 3.36,
+      "end": 4.32
+    },
+    {
+      "word": "Monta",
+      "start": 4.76,
+      "end": 4.88
+    },
+    {
+      "word": "una",
+      "start": 4.96,
+      "end": 5.04
+    },
+    {
+      "word": "batería",
+      "start": 5.12,
+      "end": 5.44
+    },
+    {
+      "word": "fija",
+      "start": 5.52,
+      "end": 5.76
+    },
+    {
+      "word": "de",
+      "start": 5.84,
+      "end": 5.92
+    },
+    {
+      "word": "casos",
+      "start": 6.0,
+      "end": 6.16
+    },
+    {
+      "word": "reales",
+      "start": 6.24,
+      "end": 6.64
+    },
+    {
+      "word": "y",
+      "start": 6.68,
+      "end": 6.72
+    },
+    {
+      "word": "ataques",
+      "start": 6.84,
+      "end": 7.2
+    },
+    {
+      "word": "que",
+      "start": 7.28,
+      "end": 7.36
+    },
+    {
+      "word": "corra",
+      "start": 7.52,
+      "end": 7.76
+    },
+    {
+      "word": "en",
+      "start": 7.84,
+      "end": 7.92
+    },
+    {
+      "word": "cada",
+      "start": 8.0,
+      "end": 8.16
+    },
+    {
+      "word": "cambio.",
+      "start": 8.24,
+      "end": 8.88
+    }
+  ]
+}

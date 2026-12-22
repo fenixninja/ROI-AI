@@ -1,0 +1,96 @@
+{
+  "text": "Cuánto de lo que afirma el agente sale de fuentes verificadas de verdad y cuánto se ha inventado.",
+  "duration": 5.68,
+  "words": [
+    {
+      "word": "Cuánto",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "de",
+      "start": 0.44,
+      "end": 0.48
+    },
+    {
+      "word": "lo",
+      "start": 0.52,
+      "end": 0.56
+    },
+    {
+      "word": "que",
+      "start": 0.64,
+      "end": 0.68
+    },
+    {
+      "word": "afirma",
+      "start": 0.72,
+      "end": 1.04
+    },
+    {
+      "word": "el",
+      "start": 1.08,
+      "end": 1.12
+    },
+    {
+      "word": "agente",
+      "start": 1.2,
+      "end": 1.68
+    },
+    {
+      "word": "sale",
+      "start": 1.76,
+      "end": 2.0
+    },
+    {
+      "word": "de",
+      "start": 2.08,
+      "end": 2.16
+    },
+    {
+      "word": "fuentes",
+      "start": 2.267,
+      "end": 2.48
+    },
+    {
+      "word": "verificadas",
+      "start": 2.56,
+      "end": 3.12
+    },
+    {
+      "word": "de",
+      "start": 3.16,
+      "end": 3.2
+    },
+    {
+      "word": "verdad",
+      "start": 3.28,
+      "end": 3.92
+    },
+    {
+      "word": "y",
+      "start": 4.0,
+      "end": 4.16
+    },
+    {
+      "word": "cuánto",
+      "start": 4.24,
+      "end": 4.64
+    },
+    {
+      "word": "se",
+      "start": 4.68,
+      "end": 4.72
+    },
+    {
+      "word": "ha",
+      "start": 4.76,
+      "end": 4.8
+    },
+    {
+      "word": "inventado.",
+      "start": 4.88,
+      "end": 5.68
+    }
+  ]
+}

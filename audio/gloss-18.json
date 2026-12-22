@@ -1,0 +1,76 @@
+{
+  "text": "Un modelo árbitro que puntúa cientos de respuestas diarias siguiendo reglas claras de calidad.",
+  "duration": 5.6,
+  "words": [
+    {
+      "word": "Un",
+      "start": 0.08,
+      "end": 0.16
+    },
+    {
+      "word": "modelo",
+      "start": 0.36,
+      "end": 0.56
+    },
+    {
+      "word": "árbitro",
+      "start": 0.64,
+      "end": 1.04
+    },
+    {
+      "word": "que",
+      "start": 1.12,
+      "end": 1.2
+    },
+    {
+      "word": "puntúa",
+      "start": 1.28,
+      "end": 1.68
+    },
+    {
+      "word": "cientos",
+      "start": 1.76,
+      "end": 2.16
+    },
+    {
+      "word": "de",
+      "start": 2.24,
+      "end": 2.32
+    },
+    {
+      "word": "respuestas",
+      "start": 2.44,
+      "end": 2.88
+    },
+    {
+      "word": "diarias",
+      "start": 2.96,
+      "end": 3.44
+    },
+    {
+      "word": "siguiendo",
+      "start": 3.52,
+      "end": 3.92
+    },
+    {
+      "word": "reglas",
+      "start": 4.0,
+      "end": 4.32
+    },
+    {
+      "word": "claras",
+      "start": 4.4,
+      "end": 4.72
+    },
+    {
+      "word": "de",
+      "start": 4.8,
+      "end": 4.88
+    },
+    {
+      "word": "calidad.",
+      "start": 4.96,
+      "end": 5.6
+    }
+  ]
+}

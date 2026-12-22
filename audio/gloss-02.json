@@ -1,0 +1,86 @@
+{
+  "text": "Llevar asistentes a todo tu ciclo de código: plan, revisiones, pruebas de regresión y operación diaria.",
+  "duration": 7.04,
+  "words": [
+    {
+      "word": "Llevar",
+      "start": 0.16,
+      "end": 0.32
+    },
+    {
+      "word": "asistentes",
+      "start": 0.4,
+      "end": 0.96
+    },
+    {
+      "word": "a",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "word": "todo",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "word": "tu",
+      "start": 1.6,
+      "end": 1.68
+    },
+    {
+      "word": "ciclo",
+      "start": 1.76,
+      "end": 2.0
+    },
+    {
+      "word": "de",
+      "start": 2.08,
+      "end": 2.16
+    },
+    {
+      "word": "código:",
+      "start": 2.2,
+      "end": 2.96
+    },
+    {
+      "word": "plan,",
+      "start": 3.16,
+      "end": 3.52
+    },
+    {
+      "word": "revisiones,",
+      "start": 3.84,
+      "end": 4.48
+    },
+    {
+      "word": "pruebas",
+      "start": 4.52,
+      "end": 4.8
+    },
+    {
+      "word": "de",
+      "start": 4.84,
+      "end": 4.88
+    },
+    {
+      "word": "regresión",
+      "start": 4.96,
+      "end": 5.52
+    },
+    {
+      "word": "y",
+      "start": 5.68,
+      "end": 5.72
+    },
+    {
+      "word": "operación",
+      "start": 5.76,
+      "end": 6.32
+    },
+    {
+      "word": "diaria.",
+      "start": 6.4,
+      "end": 7.04
+    }
+  ]
+}

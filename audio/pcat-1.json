@@ -1,0 +1,111 @@
+{
+  "text": "Convierte una idea borrosa en una especificación clara de construcción, lanzamiento y gestión con su métrica real desde el día uno.",
+  "duration": 8.16,
+  "words": [
+    {
+      "word": "Convierte",
+      "start": 0.08,
+      "end": 0.56
+    },
+    {
+      "word": "una",
+      "start": 0.64,
+      "end": 0.72
+    },
+    {
+      "word": "idea",
+      "start": 0.84,
+      "end": 0.96
+    },
+    {
+      "word": "borrosa",
+      "start": 1.04,
+      "end": 1.6
+    },
+    {
+      "word": "en",
+      "start": 1.68,
+      "end": 1.76
+    },
+    {
+      "word": "una",
+      "start": 1.84,
+      "end": 1.92
+    },
+    {
+      "word": "especificación",
+      "start": 2.0,
+      "end": 2.8
+    },
+    {
+      "word": "clara",
+      "start": 2.88,
+      "end": 3.2
+    },
+    {
+      "word": "de",
+      "start": 3.24,
+      "end": 3.28
+    },
+    {
+      "word": "construcción,",
+      "start": 3.36,
+      "end": 4.2
+    },
+    {
+      "word": "lanzamiento",
+      "start": 4.32,
+      "end": 5.04
+    },
+    {
+      "word": "y",
+      "start": 5.08,
+      "end": 5.12
+    },
+    {
+      "word": "gestión",
+      "start": 5.2,
+      "end": 5.68
+    },
+    {
+      "word": "con",
+      "start": 5.76,
+      "end": 5.92
+    },
+    {
+      "word": "su",
+      "start": 6.0,
+      "end": 6.08
+    },
+    {
+      "word": "métrica",
+      "start": 6.12,
+      "end": 6.48
+    },
+    {
+      "word": "real",
+      "start": 6.56,
+      "end": 6.8
+    },
+    {
+      "word": "desde",
+      "start": 6.88,
+      "end": 7.12
+    },
+    {
+      "word": "el",
+      "start": 7.2,
+      "end": 7.28
+    },
+    {
+      "word": "día",
+      "start": 7.44,
+      "end": 7.6
+    },
+    {
+      "word": "uno.",
+      "start": 7.68,
+      "end": 8.16
+    }
+  ]
+}

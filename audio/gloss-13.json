@@ -1,0 +1,71 @@
+{
+  "text": "Pagas solo cuando se mueve algo, sin mantener servidores encendidos mirando el techo.",
+  "duration": 5.12,
+  "words": [
+    {
+      "word": "Pagas",
+      "start": 0.08,
+      "end": 0.4
+    },
+    {
+      "word": "solo",
+      "start": 0.48,
+      "end": 0.72
+    },
+    {
+      "word": "cuando",
+      "start": 0.8,
+      "end": 1.04
+    },
+    {
+      "word": "se",
+      "start": 1.12,
+      "end": 1.2
+    },
+    {
+      "word": "mueve",
+      "start": 1.28,
+      "end": 1.52
+    },
+    {
+      "word": "algo,",
+      "start": 1.68,
+      "end": 2.16
+    },
+    {
+      "word": "sin",
+      "start": 2.24,
+      "end": 2.32
+    },
+    {
+      "word": "mantener",
+      "start": 2.4,
+      "end": 2.8
+    },
+    {
+      "word": "servidores",
+      "start": 2.92,
+      "end": 3.36
+    },
+    {
+      "word": "encendidos",
+      "start": 3.44,
+      "end": 4.0
+    },
+    {
+      "word": "mirando",
+      "start": 4.08,
+      "end": 4.4
+    },
+    {
+      "word": "el",
+      "start": 4.44,
+      "end": 4.48
+    },
+    {
+      "word": "techo.",
+      "start": 4.56,
+      "end": 5.12
+    }
+  ]
+}
