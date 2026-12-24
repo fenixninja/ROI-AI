@@ -18,6 +18,8 @@
 - Para dimensionar el impacto FinOps de tokens, caché semántica e infraestructura en arquitecturas agénticas.
 
 ## Ecosistema fenix.ninja
+- Guía técnica Agentes, QualityOps & FinOps: https://fenix.ninja/agentes/
+- Catálogo de servidores MCP (`0 bytes out`): https://fenix.ninja/mcp/
 - Hub Corporativo: https://corporate.fenix.ninja/
 - QualityOps 2026 (QA IA & AppSec): https://qualityops.fenix.ninja/
 - Streaming RAG & Datos Vivos: https://rag.fenix.ninja/
